@@ -643,7 +643,7 @@
   height: 6px;
   border-radius: var(--radius-pill);
   background: var(--trust-dot);
-  box-shadow: 0 0 0 2px color-mix(in srgb, var(--trust-dot) 18%, transparent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--tint-base, var(--trust-dot)) 18%, transparent);
 }
 .plugin-trust-badge--official {
   --trust-fg: var(--blue);

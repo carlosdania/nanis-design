@@ -182,7 +182,8 @@ function modoCss(archivos, temas) {
   // a cada tema para poder resolver sus color-mix (si no, un naranja local aguado pasaría sin mirar).
   if (temas) {
     const locales = {};
-    for (const a of archivos) for (const m of readFileSync(a, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/--([\w-]+)\s*:\s*([^;{}]+);/g)) if (!(m[1] in locales)) locales[m[1]] = m[2].trim();
+    const delTema = new Set(Object.keys(temas[0][1]).concat(Object.keys(temas[1][1])));
+    for (const a of archivos) for (const m of readFileSync(a, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/--([\w-]+)\s*:\s*([^;{}]+);/g)) if (!delTema.has(m[1]) && !(m[1] in locales)) locales[m[1]] = m[2].trim();   // las del tema no se pisan (p. ej. --tint-base solo existe en oscuro)
     temas = temas.map(([nt, vars]) => [nt, { ...locales, ...vars }]);
   }
   for (const a of archivos) {

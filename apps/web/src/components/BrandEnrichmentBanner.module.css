@@ -97,3 +97,21 @@
   cursor: default;
   opacity: 0.6;
 }
+
+/* Nanis (anti-marrón): en oscuro, deshabilitado = gris opaco (no naranja translúcido). */
+:global([data-theme="dark"]) .cta:disabled {
+  opacity: 1;
+  background: var(--bg-muted);
+  border-color: var(--border-strong);
+  color: var(--text-soft);
+  box-shadow: none;
+}
+@media (prefers-color-scheme: dark) {
+  :global(html:not([data-theme])) .cta:disabled {
+    opacity: 1;
+    background: var(--bg-muted);
+    border-color: var(--border-strong);
+    color: var(--text-soft);
+    box-shadow: none;
+  }
+}

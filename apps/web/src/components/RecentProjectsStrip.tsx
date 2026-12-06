@@ -660,7 +660,7 @@ function projectCover(
   }
   // Nanis: sin tonos 0-49° (naranjas/ocres/caqui), que en la Suite rompen el «cero marrón».
   const hue = 50 + (h % 300);
-  const hue2 = (hue + 38) % 360;
+  const hue2 = 50 + ((hue - 50 + 38) % 300);
   const style: CSSProperties = {
     background: `radial-gradient(circle at 30% 28%, hsl(${hue} 70% 78% / 0.55), transparent 42%), linear-gradient(135deg, hsl(${hue} 65% 88%), hsl(${hue2} 70% 90%))`,
   };

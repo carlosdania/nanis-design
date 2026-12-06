@@ -345,3 +345,44 @@ code {
   font-size: 0.92em;
   color: var(--text);
 }
+
+/* Nanis (anti-marrón): botones de acción con fondo naranja que al deshabilitarse bajaban la
+   opacidad (naranja translúcido sobre negro = marrón). En oscuro, deshabilitado = gris opaco. */
+[data-theme="dark"] .composer-send:disabled,
+[data-theme="dark"] .ds-setup-actions .primary:disabled,
+[data-theme="dark"] .onboarding-view__primary:disabled,
+[data-theme="dark"] .plugins-view__primary:disabled,
+[data-theme="dark"] .home-hero__submit:disabled,
+[data-theme="dark"] .modal-rename .row button.primary:disabled,
+[data-theme="dark"] .orbit-run-cta:disabled,
+[data-theme="dark"] .questions-continue:disabled,
+[data-theme="dark"] .ds-modal-primary-action:disabled,
+[data-theme="dark"] .plugin-loop-home__submit:disabled,
+[data-theme="dark"] .plugin-details-modal__primary:disabled,
+[data-theme="dark"] .assistant-feedback-submit:disabled {
+  opacity: 1;
+  background: var(--bg-muted);
+  border-color: var(--border-strong);
+  color: var(--text-soft);
+  box-shadow: none;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) .composer-send:disabled,
+  html:not([data-theme]) .ds-setup-actions .primary:disabled,
+  html:not([data-theme]) .onboarding-view__primary:disabled,
+  html:not([data-theme]) .plugins-view__primary:disabled,
+  html:not([data-theme]) .home-hero__submit:disabled,
+  html:not([data-theme]) .modal-rename .row button.primary:disabled,
+  html:not([data-theme]) .orbit-run-cta:disabled,
+  html:not([data-theme]) .questions-continue:disabled,
+  html:not([data-theme]) .ds-modal-primary-action:disabled,
+  html:not([data-theme]) .plugin-loop-home__submit:disabled,
+  html:not([data-theme]) .plugin-details-modal__primary:disabled,
+  html:not([data-theme]) .assistant-feedback-submit:disabled {
+    opacity: 1;
+    background: var(--bg-muted);
+    border-color: var(--border-strong);
+    color: var(--text-soft);
+    box-shadow: none;
+  }
+}
