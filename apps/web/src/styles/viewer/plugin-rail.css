@@ -336,12 +336,12 @@
    del selector rápido (routines.css, body.od-quick-switcher-open) siga ganando. En oscuro --amber es amarillo
    claro y la mezcla no da marrón: no se toca. */
 :where([data-theme='light']) .context-chip-strip__chip[data-kind='design-system'],
-:where([data-theme='light']) .context-chip-strip__chip[data-kind='design-system'] :is(.context-chip-strip__icon, .context-chip-strip__remove) {
+:where([data-theme='light']) .context-chip-strip__chip[data-kind='design-system'] :is(.context-chip-strip__icon, .context-chip-strip__remove, .context-chip-strip__kind) {
   color: var(--c-hue);
 }
 @media (prefers-color-scheme: light) {
   :where(html:not([data-theme])) .context-chip-strip__chip[data-kind='design-system'],
-  :where(html:not([data-theme])) .context-chip-strip__chip[data-kind='design-system'] :is(.context-chip-strip__icon, .context-chip-strip__remove) {
+  :where(html:not([data-theme])) .context-chip-strip__chip[data-kind='design-system'] :is(.context-chip-strip__icon, .context-chip-strip__remove, .context-chip-strip__kind) {
     color: var(--c-hue);
   }
 }
