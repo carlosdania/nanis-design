@@ -331,6 +331,13 @@
 .context-chip-strip__chip[data-kind='design-system'] {
   --c-hue: var(--amber); --c-tint: var(--amber-bg);
 }
+/* Nanis F7c (anti-marrón): en claro --amber es el naranja #c8300a; oscurecido con el texto negro (70-85 %)
+   cae en óxido. Va tal cual: #c8300a sobre #fff0ea ≈ 6:1. (En oscuro --amber es amarillo claro: no aplica.) */
+:root:not([data-theme='dark']) .context-chip-strip__chip[data-kind='design-system'],
+:root:not([data-theme='dark']) .context-chip-strip__chip[data-kind='design-system'] .context-chip-strip__remove:hover,
+:root:not([data-theme='dark']) .composer-shell .context-chip-strip__chip[data-kind='design-system'] .context-chip-strip__icon {
+  color: var(--c-hue);
+}
 .context-chip-strip__chip[data-kind='craft'] {
   --c-hue: var(--green); --c-tint: var(--green-bg);
 }
