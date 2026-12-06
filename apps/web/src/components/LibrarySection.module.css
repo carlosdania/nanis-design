@@ -444,6 +444,7 @@
 }
 .badge[data-source='clipper'] {
   background: var(--accent);
+  color: var(--accent-contrast);
 }
 .badge[data-source='generated'] {
   background: color-mix(in srgb, var(--purple) 88%, transparent);
@@ -452,7 +453,8 @@
   background: color-mix(in srgb, var(--green) 88%, transparent);
 }
 .badge[data-source='agent-task'] {
-  background: color-mix(in srgb, var(--warn-mix) 88%, transparent);
+  background: var(--amber);
+  color: var(--accent-contrast);
 }
 
 /* Kind badge — always visible, top-right, tinted per asset kind. */

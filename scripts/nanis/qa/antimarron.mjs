@@ -178,6 +178,13 @@ function modoTokens(archivos) {
 function modoCss(archivos, temas) {
   const fondos = [['negro', [11, 11, 12]], ['blanco', [255, 255, 255]]];
   let n = 0; const fallos = [];
+  // Variables LOCALES de componente (p. ej. --comment-accent: #ff5a3c) que no son del tema: se añaden
+  // a cada tema para poder resolver sus color-mix (si no, un naranja local aguado pasaría sin mirar).
+  if (temas) {
+    const locales = {};
+    for (const a of archivos) for (const m of readFileSync(a, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/--([\w-]+)\s*:\s*([^;{}]+);/g)) if (!(m[1] in locales)) locales[m[1]] = m[2].trim();
+    temas = temas.map(([nt, vars]) => [nt, { ...locales, ...vars }]);
+  }
   for (const a of archivos) {
     // Los comentarios se quitan conservando las líneas (en Nanis Design citan «Issue #3216» y similares).
     const crudo = readFileSync(a, 'utf8'), originales = crudo.split('\n');

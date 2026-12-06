@@ -149,7 +149,7 @@
   --accent-mix: #ffffff;
   --selected-mix: #ffffff;
   --warn-mix: #ffffff;   /* un ámbar aguado sobre negro es oliva/marrón: tinte gris + texto ámbar */
-  --pet-tint-base: #ffffff;   /* tintes de mascota (cada una con su color) = gris en oscuro */
+  --tint-base: #ffffff;   /* tintes de colores LOCALES (mascotas, conectores, comentarios…) = gris en oscuro */
 
   --green: #3dd68c;
   --green-bg: #102a1d;
@@ -215,7 +215,7 @@
     --accent-mix: #ffffff;
     --selected-mix: #ffffff;
     --warn-mix: #ffffff;
-    --pet-tint-base: #ffffff;
+    --tint-base: #ffffff;
 
     --green: #3dd68c;
     --green-bg: #102a1d;

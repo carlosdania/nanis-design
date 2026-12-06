@@ -1371,8 +1371,8 @@
   padding: 0;
   border: 3px solid #fff;
   border-radius: 50% 50% 50% 10px;
-  background: #d96a46;
-  color: white;
+  background: #ff5a1f;
+  color: #0b0b0c;
   font-size: 18px;
   font-weight: 800;
   line-height: 36px;
@@ -1383,7 +1383,7 @@
 }
 .comment-saved-pin:hover,
 .comment-active-pin:hover {
-  background: #c95e3e;
+  background: #ff7238;
   transform: translate(-50%, calc(-50% - 1px));
 }
 .comment-active-pin {
@@ -1688,8 +1688,8 @@
 .comment-side-panel {
   --comment-accent: #ff5a3c;
   --comment-accent-strong: color-mix(in srgb, var(--comment-accent) 78%, var(--text));
-  --comment-accent-surface: color-mix(in srgb, var(--comment-accent) 10%, var(--bg-panel));
-  --comment-accent-surface-strong: color-mix(in srgb, var(--comment-accent) 18%, var(--bg-panel));
+  --comment-accent-surface: color-mix(in srgb, var(--tint-base, var(--comment-accent)) 10%, var(--bg-panel));
+  --comment-accent-surface-strong: color-mix(in srgb, var(--tint-base, var(--comment-accent)) 18%, var(--bg-panel));
   --comment-accent-border: color-mix(in srgb, var(--comment-accent) 64%, var(--border));
   position: relative;
   width: 320px;
@@ -1809,7 +1809,7 @@
   padding: 0 4px;
   border-radius: var(--radius-pill);
   background: #ff5a3c;
-  color: #fff;
+  color: #0b0b0c;
   font-size: 10px;
   font-weight: 700;
   line-height: 1;
@@ -2008,7 +2008,7 @@
   align-items: center;
   gap: 4px;
   background: var(--comment-accent);
-  color: #fff;
+  color: #0b0b0c;
   border: 1px solid var(--comment-accent);
   border-radius: var(--radius-sm);
   padding: 5px 10px;
@@ -2016,14 +2016,14 @@
   cursor: pointer;
 }
 .comment-side-selectbar .primary:disabled {
-  background: color-mix(in srgb, var(--comment-accent) 45%, var(--bg-panel));
-  border-color: color-mix(in srgb, var(--comment-accent) 45%, var(--border));
-  color: color-mix(in srgb, #fff 68%, var(--text-muted));
+  background: var(--bg-muted);
+  border-color: var(--border-strong);
+  color: var(--text-soft);
   cursor: not-allowed;
 }
 .comment-side-selectbar .primary:hover:not(:disabled) {
-  background: color-mix(in srgb, var(--comment-accent) 88%, #000);
-  border-color: color-mix(in srgb, var(--comment-accent) 88%, #000);
+  background: #ff7238;
+  border-color: #ff7238;
 }
 .comment-side-new-comment {
   flex: 0 0 auto;

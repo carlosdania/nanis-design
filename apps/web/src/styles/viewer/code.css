@@ -1507,7 +1507,7 @@
   border-color: color-mix(in srgb, var(--warn-mix) 32%, transparent);
 }
 .status-pill.is-warning .status-detail {
-  color: color-mix(in srgb, var(--warn-mix) 85%, var(--text));
+  color: var(--amber);
 }
 /* Error status — agent failures, tool errors, etc. Aligned with the unified
    run-error card: neutral surface + a small red dot before the label, instead

@@ -128,8 +128,8 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background: color-mix(in srgb, var(--pet-tint-base, var(--pet-accent, var(--accent-mix))) 12%, transparent);
-  border: 1px solid color-mix(in srgb, var(--pet-accent, var(--accent-mix)) 30%, var(--border));
+  background: color-mix(in srgb, var(--tint-base, var(--pet-accent, var(--accent-mix))) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--tint-base, var(--pet-accent, var(--accent-mix))) 30%, var(--border));
 }
 .pet-current-summary__copy {
   display: grid;
@@ -272,7 +272,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: color-mix(in srgb, var(--pet-tint-base, var(--pet-accent, var(--accent-mix))) 14%, transparent);
+  background: color-mix(in srgb, var(--tint-base, var(--pet-accent, var(--accent-mix))) 14%, transparent);
 }
 .pet-card-meta {
   display: flex;
@@ -311,7 +311,7 @@
   gap: 3px;
 }
 .pet-card-badge {
-  background: color-mix(in srgb, var(--pet-tint-base, var(--pet-accent, var(--accent-mix))) 16%, transparent);
+  background: color-mix(in srgb, var(--tint-base, var(--pet-accent, var(--accent-mix))) 16%, transparent);
   border-color: var(--pet-accent);
   color: var(--pet-accent);
 }
@@ -359,7 +359,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: color-mix(in srgb, var(--pet-tint-base, var(--pet-accent, var(--accent-mix))) 14%, transparent);
+  background: color-mix(in srgb, var(--tint-base, var(--pet-accent, var(--accent-mix))) 14%, transparent);
 }
 .pet-custom-bubble {
   display: flex;
@@ -578,7 +578,7 @@
 }
 .composer-pet-menu-pet.active {
   border-color: var(--pet-accent);
-  background: color-mix(in srgb, var(--pet-tint-base, var(--pet-accent, var(--accent-mix))) 12%, transparent);
+  background: color-mix(in srgb, var(--tint-base, var(--pet-accent, var(--accent-mix))) 12%, transparent);
   color: var(--text);
 }
 .composer-pet-menu-pet span:first-child {
@@ -1105,7 +1105,7 @@
 }
 .composer-tools-pet-item.active {
   border-color: var(--pet-accent);
-  background: color-mix(in srgb, var(--pet-tint-base, var(--pet-accent, var(--accent-mix))) 12%, transparent);
+  background: color-mix(in srgb, var(--tint-base, var(--pet-accent, var(--accent-mix))) 12%, transparent);
   color: var(--text);
 }
 .composer-tools-pet-item span:first-child {

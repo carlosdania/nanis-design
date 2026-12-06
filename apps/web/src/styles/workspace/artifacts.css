@@ -2002,7 +2002,7 @@
 .settings-section-byok .settings-test-btn:focus-visible:not(:disabled) {
   border-color: var(--signal);
   background: var(--signal);
-  color: #fff;
+  color: var(--accent-contrast);
 }
 .settings-section-byok .settings-test-btn:disabled {
   opacity: 0.72;

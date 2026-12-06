@@ -1397,7 +1397,7 @@
 .protocol-chip.active:hover {
   background: var(--signal);
   border-color: var(--signal);
-  color: #fff;
+  color: var(--accent-contrast);
 }
 
 .settings-section { display: flex; flex-direction: column; gap: 12px; }
@@ -2086,7 +2086,7 @@
 }
 .orbit-automation-sub-action:hover {
   color: var(--amber);
-  border-color: color-mix(in srgb, var(--warn-mix) 55%, var(--border));
+  border-color: var(--amber);
   background: color-mix(in srgb, var(--warn-mix) 8%, var(--bg-panel));
 }
 .orbit-automation-sub-action:focus-visible {

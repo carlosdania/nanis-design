@@ -233,8 +233,8 @@
   color: var(--accent-contrast);
 }
 .plugins-home__chip--saved.is-active .plugins-home__chip-count {
-  color: white;
-  opacity: 0.85;
+  color: var(--accent-contrast);
+  opacity: 1; /* Nanis: tinta negra translúcida sobre naranja = marrón */
 }
 
 .plugins-home__linkbtn {
@@ -366,8 +366,8 @@
   color: var(--accent-contrast);
 }
 .plugins-home__pill--all.is-active .plugins-home__pill-count {
-  color: white;
-  opacity: 0.85;
+  color: var(--accent-contrast);
+  opacity: 1; /* Nanis: tinta negra translúcida sobre naranja = marrón */
 }
 .plugins-home__pill--sub-all {
   background: var(--bg-subtle);

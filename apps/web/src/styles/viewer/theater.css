@@ -118,7 +118,7 @@
   background: color-mix(in srgb, var(--accent-mix) 6%, var(--bg-panel));
 }
 .theater-lane[data-role="designer"] { border-left-color: var(--accent); }
-.theater-lane[data-role="critic"] { border-left-color: color-mix(in srgb, var(--warn-mix) 60%, var(--border)); }
+.theater-lane[data-role="critic"] { border-left-color: var(--amber); }
 .theater-lane[data-role="brand"] { border-left-color: color-mix(in srgb, var(--purple, var(--accent-mix)) 60%, var(--border)); }
 .theater-lane[data-role="a11y"] { border-left-color: color-mix(in srgb, var(--green, var(--accent-mix)) 60%, var(--border)); }
 .theater-lane[data-role="copy"] { border-left-color: color-mix(in srgb, var(--blue, var(--accent-mix)) 60%, var(--border)); }
@@ -172,7 +172,7 @@
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: color-mix(in srgb, var(--warn-mix) 60%, transparent);
+  background: var(--amber);
 }
 .theater-lane-round-dim[data-meets-half="true"] {
   background: var(--accent);
@@ -1477,7 +1477,7 @@
   height: 7px;
   border-radius: var(--radius-pill);
   background: var(--pet-accent);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--pet-tint-base, var(--pet-accent, var(--accent-mix))) 18%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--tint-base, var(--pet-accent, var(--accent-mix))) 18%, transparent);
 }
 .pet-task-dot[data-pet-task-status="queued"] {
   opacity: 0.62;
