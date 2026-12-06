@@ -2654,7 +2654,7 @@ button.ghost.mcp-copy-btn:hover:not(:disabled) {
 }
 .file-version-item:focus-visible {
   outline: none;
-  border-color: color-mix(in srgb, var(--accent-mix) 55%, var(--border));
+  border-color: var(--accent);
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-mix) 22%, transparent);
 }
 .file-version-item.active {

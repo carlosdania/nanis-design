@@ -1524,7 +1524,7 @@
 }
 
 .privacy-consent-policy-link:hover {
-  color: color-mix(in srgb, var(--accent-mix) 80%, var(--text));
+  color: color-mix(in srgb, var(--accent) 80%, var(--text));
 }
 
 .privacy-consent-policy-link:focus-visible {

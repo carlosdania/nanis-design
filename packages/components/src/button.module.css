@@ -88,3 +88,12 @@
   color: var(--text-soft);
   box-shadow: none;
 }
+@media (prefers-color-scheme: dark) {
+  :global(html:not([data-theme])) .primary:disabled {
+    opacity: 1;
+    background: var(--bg-muted);
+    border-color: var(--border-strong);
+    color: var(--text-soft);
+    box-shadow: none;
+  }
+}

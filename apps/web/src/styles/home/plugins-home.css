@@ -674,7 +674,7 @@
     linear-gradient(135deg, color-mix(in srgb, var(--accent-tint) 64%, white), var(--bg-subtle));
 }
 .plugins-home__media-fallback-glyph {
-  color: color-mix(in srgb, var(--accent-mix) 74%, var(--text));
+  color: color-mix(in srgb, var(--accent) 74%, var(--text));
   font-family: var(--serif);
   font-size: 56px;
   font-weight: 650;
@@ -1165,8 +1165,8 @@ button.plugins-home__use-menu-item:focus-visible {
 }
 .plugins-home__gallery-actions .plugins-home__action--primary:hover:not(:disabled),
 .plugins-home__gallery-actions .plugins-home__action--primary:focus-visible {
-  background: color-mix(in srgb, var(--accent-mix) 88%, #fff);
-  border-color: color-mix(in srgb, var(--accent-mix) 88%, #fff);
+  background: color-mix(in srgb, var(--accent) 88%, #fff);
+  border-color: color-mix(in srgb, var(--accent) 88%, #fff);
   color: var(--bg-panel);
 }
 .plugins-home__gallery-actions .plugins-home__action--secondary {

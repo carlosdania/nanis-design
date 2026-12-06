@@ -204,7 +204,7 @@
   background: var(--bg-panel);
 }
 .db-address-form:focus-within {
-  border-color: color-mix(in srgb, var(--accent-mix) 55%, var(--border));
+  border-color: var(--accent);
   background: var(--bg-panel);
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-mix) 15%, transparent);
 }
@@ -616,7 +616,7 @@
     box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent-mix) 40%, transparent);
   }
   50% {
-    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent-mix) 72%, transparent), 0 0 0 3px color-mix(in srgb, var(--accent-mix) 12%, transparent);
+    box-shadow: inset 0 0 0 1px var(--accent), 0 0 0 3px color-mix(in srgb, var(--accent-mix) 12%, transparent);
   }
 }
 

@@ -2274,7 +2274,7 @@
 }
 
 .memory-connector-row:has(.memory-connector-input:focus-visible) {
-  outline: 2px solid color-mix(in srgb, var(--accent-mix) 70%, transparent);
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 

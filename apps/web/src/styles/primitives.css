@@ -109,6 +109,15 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
   color: var(--text-soft);
   box-shadow: none;
 }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) button.primary:disabled {
+    opacity: 1;
+    background: var(--bg-muted);
+    border-color: var(--border-strong);
+    color: var(--text-soft);
+    box-shadow: none;
+  }
+}
 
 .od-tooltip {
   position: relative;

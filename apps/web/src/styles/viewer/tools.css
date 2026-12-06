@@ -379,7 +379,7 @@
   opacity: 0.85;
 }
 .file-ops-badge--read {
-  color: color-mix(in oklab, var(--accent-mix) 80%, var(--text));
+  color: color-mix(in oklab, var(--accent) 80%, var(--text));
   border-color: color-mix(in oklab, var(--accent-mix) 30%, var(--border));
 }
 .file-ops-badge--write {
@@ -768,7 +768,7 @@
 .template-share-platform:hover:not(:disabled):not([aria-disabled='true']),
 .template-share-platform:focus-visible {
   background: var(--bg-subtle);
-  border-color: color-mix(in srgb, var(--accent-mix) 55%, var(--border));
+  border-color: var(--accent);
   outline: none;
 }
 .template-share-platform:disabled,
@@ -998,7 +998,7 @@
   background: color-mix(in srgb, var(--bg-panel) 70%, transparent);
 }
 .pptx-export-mode-option.active {
-  border-color: color-mix(in srgb, var(--accent-mix) 55%, var(--border));
+  border-color: var(--accent);
   background: var(--bg-panel);
   box-shadow: 0 1px 2px color-mix(in srgb, var(--text) 8%, transparent);
 }

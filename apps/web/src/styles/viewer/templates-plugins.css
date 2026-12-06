@@ -1773,7 +1773,7 @@
 }
 .settings-skills .skills-row-summary-source {
   color: var(--accent-fg);
-  border-color: color-mix(in srgb, var(--accent-mix) 50%, transparent);
+  border-color: var(--accent);
   background: color-mix(in srgb, var(--accent-mix) 8%, transparent);
 }
 .settings-skills .skills-row-summary-category {
@@ -1782,7 +1782,7 @@
    * neutral border when --accent-2 is not defined by the active theme. */
   text-transform: none;
   letter-spacing: 0.02em;
-  color: color-mix(in srgb, var(--accent-mix) 80%, var(--text-muted));
+  color: color-mix(in srgb, var(--accent) 80%, var(--text-muted));
   border-color: color-mix(in srgb, var(--accent-mix) 25%, transparent);
   background: color-mix(in srgb, var(--accent-mix) 5%, transparent);
 }

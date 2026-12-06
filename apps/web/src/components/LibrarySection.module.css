@@ -443,7 +443,7 @@
   backdrop-filter: blur(4px);
 }
 .badge[data-source='clipper'] {
-  background: color-mix(in srgb, var(--accent-mix) 88%, transparent);
+  background: var(--accent);
 }
 .badge[data-source='generated'] {
   background: color-mix(in srgb, var(--purple) 88%, transparent);

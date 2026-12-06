@@ -2460,7 +2460,7 @@ body.entry-resizing { cursor: col-resize; user-select: none; }
   background: color-mix(in srgb, var(--bg) 94%, var(--bg-panel));
 }
 .chat-history-search:focus-within {
-  border-color: color-mix(in srgb, var(--accent-mix) 58%, var(--border));
+  border-color: var(--accent);
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent-mix) 22%, transparent);
 }
 .chat-history-search svg {

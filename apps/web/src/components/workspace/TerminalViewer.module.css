@@ -20,7 +20,7 @@
   --terminal-ansi-black: #24292f;
   --terminal-ansi-red: #b42318;
   --terminal-ansi-green: #087443;
-  --terminal-ansi-yellow: var(--amber);
+  --terminal-ansi-yellow: #7a6f00;
   --terminal-ansi-blue: #1d4ed8;
   --terminal-ansi-magenta: #7e22ce;
   --terminal-ansi-cyan: #047481;
@@ -28,7 +28,7 @@
   --terminal-ansi-bright-black: #6b7280;
   --terminal-ansi-bright-red: #d92d20;
   --terminal-ansi-bright-green: #099250;
-  --terminal-ansi-bright-yellow: var(--amber);
+  --terminal-ansi-bright-yellow: #8f8200;
   --terminal-ansi-bright-blue: #2563eb;
   --terminal-ansi-bright-magenta: #9333ea;
   --terminal-ansi-bright-cyan: #0891b2;

@@ -15,7 +15,9 @@
    Uso:  node scripts/nanis/qa/capturas.mjs [url-base] [carpeta] [vistas]
          url-base  http://127.0.0.1:7466   (daemon local: node apps/daemon/dist/cli.js --port 7466)
          carpeta   /tmp/od-qa/capturas
-         vistas    inicio,proyectos,sistemas,tareas,plugins,biblioteca,integraciones,proyecto
+         vistas    inicio,proyectos,sistemas,tareas,plugins,biblioteca,integraciones,proyecto,ajustes
+                   (ajustes = las secciones del diálogo de Ajustes; las muestras de color de los
+                   sistemas de diseño del usuario, .library-ds-swatch, no cuentan)
    Playwright: se busca como «playwright» o en $PLAYWRIGHT_DIR (por defecto el de la Suite).
    ============================================================ */
 import { createRequire } from 'node:module';
@@ -36,7 +38,8 @@ const RUTAS = {
   inicio: '/', proyectos: '/projects', sistemas: '/design-systems', tareas: '/tasks', plugins: '/plugins',
   biblioteca: '/library', integraciones: '/integrations', proyecto: '/projects/qa-brasa',
 };
-const VISTAS = (process.argv[4] || Object.keys(RUTAS).join(',')).split(',');
+const VISTAS = (process.argv[4] || Object.keys(RUTAS).join(',')).split(',').filter((v) => RUTAS[v]);
+const AJUSTES = !process.argv[4] || process.argv[4].split(',').includes('ajustes');
 const TAMANOS = [
   { id: 'm390', width: 390, height: 844, movil: true },
   { id: 'm430', width: 430, height: 932, movil: true },
@@ -59,7 +62,7 @@ const medir = (page) => page.evaluate(() => {
   const sel = (el) => el.tagName.toLowerCase() + (el.classList.length ? '.' + [...el.classList].slice(0, 2).join('.') : '');
   const aa = [], blancoNaranja = [];
   for (const el of document.querySelectorAll('body *')) {
-    if (el.closest('iframe, canvas, svg, .excalidraw')) continue;
+    if (el.closest('iframe, canvas, svg, .excalidraw, .library-ds-swatch')) continue;
     if (![...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) continue;
     if (!visible(el)) continue;
     const f = fondo(el); if (!f) continue;
@@ -83,10 +86,29 @@ for (const tema of ['dark', 'light']) {
     const page = await ctx.newPage();
     const errores = [];
     page.on('pageerror', (e) => errores.push(String(e.message).slice(0, 140)));
-    for (const v of VISTAS) {
-      await page.goto(`${BASE}${RUTAS[v]}?theme=${tema}`, { waitUntil: 'networkidle', timeout: 45000 }).catch(() => {});
-      await page.waitForTimeout(1200);
-      const marron = await page.evaluate(escaneoDom, { ...ZONA, m: ZONA.m, ignorar: 'iframe' });
+    const pasos = [];
+    for (const v of VISTAS) pasos.push({ v, ir: () => page.goto(`${BASE}${RUTAS[v]}?theme=${tema}`, { waitUntil: 'networkidle', timeout: 45000 }).catch(() => {}) });
+    // Ajustes: cada sección del diálogo (Execution mode, Apariencia, Mascotas…), que las vistas no abren.
+    if (AJUSTES) {
+      pasos.push({ v: 'ajustes', ir: async () => {
+        await page.goto(`${BASE}/?theme=${tema}`, { waitUntil: 'networkidle', timeout: 45000 }).catch(() => {});
+        await page.waitForTimeout(800);
+        await page.locator('.settings-icon-btn:visible').first().click({ timeout: 4000 }).catch(() => {});
+        await page.waitForTimeout(500);
+        if (!(await page.locator('.settings-nav-item').count())) await page.getByRole('menuitem', { name: /settings|ajustes/i }).first().click({ timeout: 3000 }).catch(() => {});
+        await page.waitForTimeout(700);
+      } });
+      for (let i = 0; i < 16; i++) pasos.push({ v: `ajustes${String(i).padStart(2, '0')}`, ir: async () => {
+        const items = page.locator('.settings-nav-item');
+        if (i >= (await items.count())) return 'fin';
+        await items.nth(i).click({ timeout: 3000 }).catch(() => {});
+        await page.waitForTimeout(600);
+      } });
+    }
+    for (const { v, ir } of pasos) {
+      if ((await ir()) === 'fin') continue;
+      await page.waitForTimeout(v.startsWith('ajustes') ? 100 : 1200);
+      const marron = await page.evaluate(escaneoDom, { ...ZONA, m: ZONA.m, ignorar: 'iframe, .library-ds-swatch' });
       const m = await medir(page);
       const nombre = `${v}-${tam.id}-${tema === 'dark' ? 'oscuro' : 'claro'}`;
       await page.screenshot({ path: join(SALIDA, nombre + '.png') });

@@ -22,7 +22,7 @@
   top: 0;
   bottom: 0;
   width: 3px;
-  background: linear-gradient(180deg, var(--accent) 0%, color-mix(in srgb, var(--accent-mix) 50%, transparent) 100%);
+  background: linear-gradient(180deg, var(--accent) 0%, var(--accent) 100%);
 }
 .orbit-artifact-strip.is-legacy {
   background: var(--bg-subtle);
@@ -391,11 +391,11 @@
 }
 .settings-about-update-button--primary {
   color: var(--accent-contrast, #ffffff);
-  border-color: color-mix(in srgb, var(--accent-mix) 72%, var(--border-strong));
+  border-color: var(--accent);
   background:
     linear-gradient(
       180deg,
-      color-mix(in srgb, var(--accent-mix) 88%, #ffffff 12%),
+      color-mix(in srgb, var(--accent) 88%, #ffffff 12%),
       var(--accent-strong)
     );
   box-shadow:
@@ -424,12 +424,12 @@
 }
 .settings-about-update-button--primary:hover:not(:disabled) {
   color: var(--accent-contrast, #ffffff);
-  border-color: color-mix(in srgb, var(--accent-mix) 88%, #ffffff);
+  border-color: color-mix(in srgb, var(--accent) 88%, #ffffff);
   background:
     linear-gradient(
       180deg,
-      color-mix(in srgb, var(--accent-mix) 78%, #ffffff 22%),
-      color-mix(in srgb, var(--accent-mix) 94%, #000000 6%)
+      color-mix(in srgb, var(--accent) 78%, #ffffff 22%),
+      color-mix(in srgb, var(--accent) 94%, #000000 6%)
     );
   box-shadow:
     0 0 0 1px color-mix(in srgb, var(--accent-mix) 30%, transparent),
@@ -437,7 +437,7 @@
 }
 .settings-about-update-button--primary:active:not(:disabled) {
   transform: translateY(1px);
-  background: color-mix(in srgb, var(--accent-mix) 86%, #000000 14%);
+  background: color-mix(in srgb, var(--accent) 86%, #000000 14%);
   box-shadow:
     inset 0 1px 4px color-mix(in srgb, #000000 28%, transparent),
     0 0 0 1px color-mix(in srgb, var(--accent-mix) 34%, transparent);
@@ -858,7 +858,7 @@
   border-radius: var(--radius-pill);
   background:
     radial-gradient(circle at center, var(--bg-subtle) 50%, transparent 52%),
-    conic-gradient(from 0deg, color-mix(in srgb, var(--accent-mix) 92%, #fff) 0 84deg, color-mix(in srgb, var(--accent-mix) 22%, transparent) 84deg 180deg, transparent 180deg 360deg);
+    conic-gradient(from 0deg, color-mix(in srgb, var(--accent) 92%, #fff) 0 84deg, color-mix(in srgb, var(--accent-mix) 22%, transparent) 84deg 180deg, transparent 180deg 360deg);
   box-shadow:
     0 0 0 1px color-mix(in srgb, var(--accent-mix) 18%, transparent),
     0 0 32px color-mix(in srgb, var(--accent-mix) 18%, transparent);
@@ -1258,7 +1258,7 @@
   inset: 12px auto 12px 0;
   width: 4px;
   border-radius: 0 999px 999px 0;
-  background: linear-gradient(180deg, var(--accent), color-mix(in srgb, var(--accent-mix) 56%, var(--selected-mix)));
+  background: var(--selected);
 }
 .agent-card-installed.active .agent-card-main {
   background:
@@ -1464,7 +1464,7 @@
   border: 1px solid color-mix(in srgb, var(--accent-mix) 24%, var(--border-soft));
   border-radius: var(--radius-pill);
   background: color-mix(in srgb, var(--accent-mix) 8%, var(--bg-panel));
-  color: color-mix(in srgb, var(--accent-mix) 82%, var(--text-strong));
+  color: color-mix(in srgb, var(--accent) 82%, var(--text-strong));
   font-size: 10.5px;
   font-weight: 680;
   line-height: 1;
@@ -1603,7 +1603,7 @@
   transform: scale(0.97);
 }
 .agent-card-amr-upgrade:focus-visible {
-  outline: 2px solid color-mix(in srgb, var(--accent-mix) 55%, transparent);
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1993,15 +1993,15 @@
 .settings-section-byok .settings-test-btn.loading {
   border-color: var(--selected);
   background: var(--selected);
-  color: #fff;
+  color: var(--accent-contrast);
   box-shadow:
     0 0 0 3px var(--selected-soft),
     0 1px 2px color-mix(in srgb, var(--selected-mix) 22%, transparent);
 }
 .settings-section-byok .settings-test-btn:hover:not(:disabled),
 .settings-section-byok .settings-test-btn:focus-visible:not(:disabled) {
-  border-color: color-mix(in srgb, var(--selected-mix) 82%, var(--text-strong));
-  background: color-mix(in srgb, var(--selected-mix) 88%, var(--text-strong));
+  border-color: var(--signal);
+  background: var(--signal);
   color: #fff;
 }
 .settings-section-byok .settings-test-btn:disabled {
@@ -2245,7 +2245,7 @@
   margin-top: 1px;
 }
 .model-select-searchable__option.is-active .model-select-searchable__option-meta {
-  color: color-mix(in srgb, var(--accent-mix) 60%, var(--text-muted));
+  color: color-mix(in srgb, var(--accent) 60%, var(--text-muted));
 }
 .model-select-searchable__value-badge[data-tag='fast'],
 .model-select-searchable__option-badge[data-tag='fast'] {
@@ -2842,7 +2842,7 @@
 .newproj-provider-badge.integrated {
   border: 1px solid color-mix(in srgb, var(--accent-mix) 24%, transparent);
   background: color-mix(in srgb, var(--accent-mix) 10%, transparent);
-  color: color-mix(in srgb, var(--accent-mix) 78%, var(--text-strong));
+  color: color-mix(in srgb, var(--accent) 78%, var(--text-strong));
 }
 .newproj-provider-badge.unsupported {
   border: 1px solid var(--border);

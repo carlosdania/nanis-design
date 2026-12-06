@@ -469,7 +469,7 @@
 }
 
 .sectionEditFocus {
-  border-color: color-mix(in srgb, var(--accent-mix) 62%, var(--border));
+  border-color: var(--accent);
   background:
     linear-gradient(
       0deg,
@@ -564,7 +564,7 @@
 
 .moduleActionLoading {
   color: var(--accent-fg);
-  border-color: color-mix(in srgb, var(--accent-mix) 55%, var(--border));
+  border-color: var(--accent);
 }
 
 .moduleAction:focus-visible {
@@ -1060,7 +1060,7 @@
 .shotDeleteLoading {
   opacity: 1;
   color: var(--accent-fg);
-  border-color: color-mix(in srgb, var(--accent-mix) 55%, var(--border));
+  border-color: var(--accent);
 }
 
 .shotMeta {

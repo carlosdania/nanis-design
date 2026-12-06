@@ -2550,7 +2550,7 @@ a.ds-source-link-open:focus-visible {
   max-width: 520px;
 }
 .ds-project-loading-kicker {
-  color: color-mix(in srgb, var(--accent-mix) 70%, var(--text-muted));
+  color: color-mix(in srgb, var(--accent) 70%, var(--text-muted));
   font-size: 11px;
   font-weight: 750;
   line-height: 1.2;

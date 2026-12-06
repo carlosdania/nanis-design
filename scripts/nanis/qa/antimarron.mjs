@@ -113,10 +113,14 @@ export function resolverColor(expr, vars, prof = 0) {
     const suma = px + py; const A = resolverColor(cx, vars, prof + 1), B = resolverColor(cy, vars, prof + 1); if (!A || !B) return null;
     const wx = px / suma, wy = py / suma;
     const a = A.a * wx + B.a * wy; if (!a) return { rgb: [0, 0, 0], a: 0 };
-    const enSrgb = /srgb/i.test(esp);
-    const la = enSrgb ? A.rgb.map(lin) : aOklab(A.rgb), lb = enSrgb ? B.rgb.map(lin) : aOklab(B.rgb);
+    // CSS: «in srgb» interpola los valores CON gamma; «in srgb-linear», en luz lineal (F7b: antes todo
+    // srgb se mezclaba en lineal y una mezcla con negro salía más clara de lo que pinta el navegador).
+    const esp2 = /srgb-linear/i.test(esp) ? 'lin' : /srgb/i.test(esp) ? 'srgb' : 'oklab';
+    const ida = esp2 === 'lin' ? (c) => c.map(lin) : esp2 === 'srgb' ? (c) => c : aOklab;
+    const vuelta = esp2 === 'lin' ? (m) => m.map(gam) : esp2 === 'srgb' ? (m) => m.map((v) => Math.round(Math.min(255, Math.max(0, v)))) : deOklab;
+    const la = ida(A.rgb), lb = ida(B.rgb);
     const mix = la.map((_, i) => (la[i] * A.a * wx + lb[i] * B.a * wy) / a);
-    return { rgb: enSrgb ? mix.map(gam) : deOklab(mix), a: a * Math.min(1, suma / 100) };
+    return { rgb: vuelta(mix), a: a * Math.min(1, suma / 100) };
   }
   const c = colores(expr); return c.length === 1 && c[0].txt.length >= expr.length - 2 ? c[0] : null;
 }

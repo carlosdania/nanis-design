@@ -225,14 +225,14 @@
 }
 
 .primary {
-  border-color: color-mix(in srgb, var(--accent-mix) 55%, var(--border));
+  border-color: var(--accent);
   background: var(--accent);
   color: var(--accent-contrast, #fff);
 }
 
 .primary:hover,
 .primary:focus-visible {
-  background: color-mix(in srgb, var(--accent-mix) 88%, #000);
+  background: var(--accent);
 }
 
 .button:disabled {

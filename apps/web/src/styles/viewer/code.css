@@ -82,7 +82,7 @@
   --markdown-code-control-hover: var(--bg-fill-secondary);
   --markdown-inline-code-bg: color-mix(in oklab, var(--accent-mix) 9%, var(--bg-panel));
   --markdown-inline-code-border: color-mix(in oklab, var(--accent-mix) 18%, var(--border-soft));
-  --markdown-inline-code-text: color-mix(in oklab, var(--accent-mix) 72%, var(--text));
+  --markdown-inline-code-text: color-mix(in oklab, var(--accent) 72%, var(--text));
   max-width: 820px;
   margin: 0 auto;
   padding: 42px 42px 72px;
@@ -103,7 +103,7 @@
   --markdown-code-muted: var(--text-muted);
   --markdown-inline-code-bg: color-mix(in oklab, var(--accent-mix) 16%, transparent);
   --markdown-inline-code-border: color-mix(in oklab, var(--accent-mix) 24%, var(--border-soft));
-  --markdown-inline-code-text: color-mix(in oklab, var(--accent-mix) 72%, var(--text-strong));
+  --markdown-inline-code-text: color-mix(in oklab, var(--accent) 72%, var(--text-strong));
 }
 @media (prefers-color-scheme: dark) {
   html:not([data-theme]) .markdown-rendered {
@@ -114,7 +114,7 @@
     --markdown-code-muted: var(--text-muted);
     --markdown-inline-code-bg: color-mix(in oklab, var(--accent-mix) 16%, transparent);
     --markdown-inline-code-border: color-mix(in oklab, var(--accent-mix) 24%, var(--border-soft));
-    --markdown-inline-code-text: color-mix(in oklab, var(--accent-mix) 72%, var(--text-strong));
+    --markdown-inline-code-text: color-mix(in oklab, var(--accent) 72%, var(--text-strong));
   }
 }
 .markdown-status {
@@ -185,7 +185,7 @@
 .markdown-rendered li { padding-left: 0.15em; }
 .markdown-rendered li + li { margin-top: 6px; }
 .markdown-rendered li::marker {
-  color: color-mix(in oklab, var(--accent-mix) 72%, var(--text-muted));
+  color: color-mix(in oklab, var(--accent) 72%, var(--text-muted));
 }
 .markdown-rendered blockquote {
   margin: 18px 0;
@@ -228,7 +228,7 @@
   width: 18px;
   height: 2px;
   border-radius: var(--radius-pill);
-  background: color-mix(in oklab, var(--accent-mix) 72%, var(--markdown-code-muted));
+  background: color-mix(in oklab, var(--accent) 72%, var(--markdown-code-muted));
 }
 .markdown-code-copy {
   position: absolute;

@@ -1147,10 +1147,10 @@
 }
 .app .msg.user .user-text {
   padding: 8px 12px;
-  border: 1px solid color-mix(in srgb, var(--selected-mix) 88%, #000);
+  border: 1px solid var(--signal);
   border-radius: 14px 14px 4px 14px;
   background: var(--selected);
-  color: #fff;
+  color: var(--accent-contrast);
   line-height: 1.45;
   font-size: 13.5px;
   box-shadow: var(--shadow-xs);
@@ -2508,7 +2508,7 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
   opacity: 0.55;
 }
 .app .handoff-path-button.copied {
-  border-color: color-mix(in srgb, var(--accent-mix) 50%, var(--border));
+  border-color: var(--accent);
   background: color-mix(in srgb, var(--accent-mix) 10%, var(--bg-panel));
 }
 .app .handoff-path-button-main,
@@ -2629,7 +2629,7 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
 }
 .app .handoff-target-card.active,
 .app .handoff-target-card.copied {
-  border-color: color-mix(in srgb, var(--accent-mix) 50%, var(--border));
+  border-color: var(--accent);
   background: color-mix(in srgb, var(--accent-mix) 10%, var(--bg-panel));
 }
 .app .handoff-target-card .agent-icon {
@@ -2727,7 +2727,7 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
 }
 .app .handoff-framework-chip.active {
   color: var(--accent-strong);
-  border-color: color-mix(in srgb, var(--accent-mix) 78%, var(--border));
+  border-color: var(--accent);
   background: color-mix(in srgb, var(--accent-mix) 18%, var(--bg-panel));
   box-shadow:
     0 0 0 1px color-mix(in srgb, var(--accent-mix) 18%, transparent),
@@ -2736,7 +2736,7 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
 }
 .app .handoff-framework-chip.active:hover {
   color: var(--accent-strong);
-  border-color: color-mix(in srgb, var(--accent-mix) 88%, var(--border));
+  border-color: var(--accent);
   background: color-mix(in srgb, var(--accent-mix) 22%, var(--bg-panel));
 }
 .app .handoff-menu-divider {

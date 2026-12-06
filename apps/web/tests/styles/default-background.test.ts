@@ -11,18 +11,19 @@ function cssBlock(selector: string): string {
 }
 
 describe('default app background colors', () => {
-  it('uses the release light background color by default', () => {
+  // Nanis (Brasa v2 de la NaniSuite): claro = grises fríos; oscuro = negro neutro por capas.
+  it('uses the Brasa v2 light background color by default', () => {
     const root = cssBlock(':root');
 
-    expect(root).toContain('--bg: #faf9f7;');
-    expect(root).toContain('--bg-app: #faf9f7;');
+    expect(root).toContain('--bg: #f4f5f7;');
+    expect(root).toContain('--bg-app: #f4f5f7;');
   });
 
-  it('keeps the dark theme background unchanged', () => {
+  it('uses the Brasa v2 neutral near-black dark background', () => {
     const dark = cssBlock('[data-theme="dark"]');
 
-    expect(dark).toContain('--bg: #1a1917;');
-    expect(dark).toContain('--bg-app: #1a1917;');
+    expect(dark).toContain('--bg: #0b0b0c;');
+    expect(dark).toContain('--bg-app: #0b0b0c;');
   });
 
   it('prefers platform UI fonts over optional local app fonts', () => {

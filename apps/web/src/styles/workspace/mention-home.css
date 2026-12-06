@@ -1387,16 +1387,16 @@
 }
 .protocol-chip.active {
   background: var(--selected);
-  border-color: color-mix(in srgb, var(--selected-mix) 86%, var(--text-strong));
-  color: #fff;
+  border-color: var(--signal);
+  color: var(--accent-contrast);
   font-weight: 600;
   box-shadow:
     0 0 0 3px var(--selected-soft),
     0 1px 2px color-mix(in srgb, var(--selected-mix) 22%, transparent);
 }
 .protocol-chip.active:hover {
-  background: color-mix(in srgb, var(--selected-mix) 88%, var(--text-strong));
-  border-color: color-mix(in srgb, var(--selected-mix) 80%, var(--text-strong));
+  background: var(--signal);
+  border-color: var(--signal);
   color: #fff;
 }
 
@@ -1618,8 +1618,8 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent-mix) 70%, #000) 100%);
-  color: #fff;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent) 100%);
+  color: var(--accent-contrast);
   box-shadow: 0 6px 14px color-mix(in srgb, var(--accent-mix) 32%, transparent);
   flex-shrink: 0;
 }
@@ -1724,7 +1724,7 @@
   transform: none;
 }
 .orbit-run-cta.is-busy {
-  background: color-mix(in srgb, var(--accent-mix) 75%, #000);
+  background: var(--accent);
   border-color: transparent;
 }
 .orbit-run-cta .icon-spin {
@@ -2133,7 +2133,7 @@
 }
 .orbit-template-select-input:focus-visible {
   outline: none;
-  border-color: color-mix(in srgb, var(--accent-mix) 50%, var(--border));
+  border-color: var(--accent);
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-mix) 18%, transparent);
 }
 .orbit-template-select-input:disabled {
@@ -2412,7 +2412,7 @@
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent-mix) 70%, #000) 100%);
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent) 100%);
   color: var(--btn-primary-fg, #fff);
   box-shadow: 0 4px 10px color-mix(in srgb, var(--accent-mix) 32%, transparent);
 }
@@ -2465,8 +2465,8 @@
   font-weight: 600;
   letter-spacing: 0.005em;
   color: var(--btn-primary-fg, #fff);
-  background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent-mix) 70%, #000) 100%);
-  border: 1px solid color-mix(in srgb, var(--accent-mix) 60%, transparent);
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent) 100%);
+  border: 1px solid var(--accent);
   border-radius: var(--radius-pill);
   cursor: pointer;
   transition: transform 140ms var(--ease-out), box-shadow 140ms var(--ease-out), filter 140ms var(--ease-out);

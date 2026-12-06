@@ -428,7 +428,7 @@
   border-radius: var(--radius-sm);
   border: 1px solid color-mix(in srgb, var(--accent-mix) 20%, var(--border));
   background: color-mix(in srgb, var(--accent-tint) 72%, var(--bg));
-  color: color-mix(in srgb, var(--accent-mix) 72%, var(--text-strong));
+  color: color-mix(in srgb, var(--accent) 72%, var(--text-strong));
   font-size: 9px;
   font-weight: 600;
   line-height: 12px;
@@ -1385,6 +1385,12 @@
 [data-theme="dark"] .composer-inline-mention::before { box-shadow: 0 0 0 2px var(--bg-muted); }
 [data-theme="dark"] .composer-inline-mention:hover { border-color: var(--text-faint); background: var(--accent-soft); }
 [data-theme="dark"] .composer-inline-mention.selected { background: var(--accent-soft); }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) .composer-inline-mention { border-color: var(--border-strong); background: var(--bg-muted); }
+  html:not([data-theme]) .composer-inline-mention::before { box-shadow: 0 0 0 2px var(--bg-muted); }
+  html:not([data-theme]) .composer-inline-mention:hover { border-color: var(--text-faint); background: var(--accent-soft); }
+  html:not([data-theme]) .composer-inline-mention.selected { background: var(--accent-soft); }
+}
 .composer-inline-mention--asset      { --m-hue: var(--text-soft); --m-tint: var(--bg-subtle); }
 /* Working-directory picker row, directly below the input and above the
    controls — mirrors the Home composer's placement. */
