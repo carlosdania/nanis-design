@@ -15,8 +15,8 @@
   white-space: nowrap;
   text-transform: capitalize;
   color: var(--accent-strong);
-  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
-  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 40%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 14%, transparent);
 }
 .plan-badge--sm {
   padding: 1px 7px;

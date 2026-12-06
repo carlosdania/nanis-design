@@ -20,11 +20,11 @@
 }
 
 .warning {
-  border-left-color: color-mix(in srgb, var(--warning, #d9a441) 40%, var(--border));
+  border-left-color: color-mix(in srgb, var(--warn-mix) 40%, var(--border));
 }
 
 .info {
-  border-left-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  border-left-color: color-mix(in srgb, var(--accent-mix) 40%, var(--border));
 }
 
 .message {

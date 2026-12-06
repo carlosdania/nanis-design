@@ -99,8 +99,8 @@
   max-width: 100%;
   padding: 6px 10px;
   border-radius: var(--radius-sm);
-  border: 1px solid color-mix(in srgb, var(--accent) 32%, var(--border));
-  background: color-mix(in srgb, var(--accent) 9%, var(--bg-panel));
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 32%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 9%, var(--bg-panel));
   color: var(--accent-strong);
   font-size: 12px;
   line-height: 1.35;
@@ -128,8 +128,8 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background: color-mix(in srgb, var(--pet-accent, var(--accent)) 12%, transparent);
-  border: 1px solid color-mix(in srgb, var(--pet-accent, var(--accent)) 30%, var(--border));
+  background: color-mix(in srgb, var(--pet-accent, var(--accent-mix)) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--pet-accent, var(--accent-mix)) 30%, var(--border));
 }
 .pet-current-summary__copy {
   display: grid;
@@ -359,7 +359,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: color-mix(in srgb, var(--pet-accent, var(--accent)) 14%, transparent);
+  background: color-mix(in srgb, var(--pet-accent, var(--accent-mix)) 14%, transparent);
 }
 .pet-custom-bubble {
   display: flex;
@@ -709,8 +709,8 @@
   color: var(--text);
 }
 .composer-toolbox-trigger.active {
-  background: color-mix(in srgb, var(--accent) 10%, var(--bg-subtle));
-  border-color: color-mix(in srgb, var(--accent) 26%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 10%, var(--bg-subtle));
+  border-color: color-mix(in srgb, var(--accent-mix) 26%, var(--border));
   color: var(--text);
 }
 .composer-tools-menu {
@@ -792,7 +792,7 @@
   height: 22px;
   flex: 0 0 22px;
   border-radius: var(--radius-sm);
-  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 10%, transparent);
   color: var(--text);
 }
 .composer-design-toolbox-skill {
@@ -934,7 +934,7 @@
 }
 .composer-tools-search:focus {
   border-color: var(--accent);
-  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 18%, transparent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-mix) 18%, transparent);
 }
 .composer-tools-empty {
   padding: 14px 10px;

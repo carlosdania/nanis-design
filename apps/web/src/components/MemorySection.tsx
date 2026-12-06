@@ -2519,7 +2519,7 @@ export function MemorySection({
                     margin: 0,
                     color:
                       indexDraft !== null
-                        ? 'var(--text-warning, #b06a00)'
+                        ? 'var(--text-warning, var(--amber))'
                         : 'var(--text-muted, #888)',
                     fontWeight: indexDraft !== null ? 600 : 400,
                   }}

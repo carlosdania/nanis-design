@@ -184,7 +184,7 @@
   font-weight: 600;
 }
 .marketplace-view__catalogs a {
-  color: var(--accent);
+  color: var(--accent-fg);
   text-decoration: none;
 }
 .marketplace-view__catalogs a:hover {

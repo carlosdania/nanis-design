@@ -48,7 +48,7 @@ const ACCENT_SWATCHES = [
   '#d97a26',
   '#9c2a25',
   '#74716b',
-  '#0d0c0a',
+  '#0b0b0c',
 ];
 
 export function PetSettings({ cfg, setCfg }: Props) {

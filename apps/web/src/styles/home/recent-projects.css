@@ -179,7 +179,7 @@
   font-family: var(--serif);
   font-size: 32px;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--accent-fg);
   letter-spacing: -0.02em;
 }
 .recent-projects__card-meta {
@@ -215,7 +215,7 @@
   font-weight: 500;
 }
 .recent-projects__card-status-running {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .recent-projects__card-status-awaiting_input {
   color: var(--amber);

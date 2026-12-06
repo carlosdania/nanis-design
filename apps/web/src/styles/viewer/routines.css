@@ -34,7 +34,7 @@
 }
 .project-actions-button-primary {
   background: var(--accent);
-  color: var(--accent-text, white);
+  color: var(--accent-contrast);
   border-color: var(--accent);
 }
 .project-actions-button-primary:hover:not(:disabled) {
@@ -42,8 +42,8 @@
   background: var(--accent);
 }
 .project-actions-button-warning {
-  border-color: var(--warning, #d97706);
-  color: var(--warning, #d97706);
+  border-color: var(--amber);
+  color: var(--amber);
 }
 .project-actions-button-pending {
   display: inline-flex;
@@ -58,7 +58,7 @@
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  border: 2px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border: 2px solid color-mix(in srgb, var(--accent-mix) 30%, transparent);
   border-top-color: var(--accent);
   animation: project-actions-spin 0.8s linear infinite;
 }
@@ -74,7 +74,7 @@
 .project-actions-link {
   background: none;
   border: none;
-  color: var(--accent);
+  color: var(--accent-fg);
   font-size: 12.5px;
   cursor: pointer;
   padding: 0;
@@ -90,8 +90,8 @@
   font-size: 11.5px;
   padding: 2px 8px;
   border-radius: var(--radius-pill);
-  background: color-mix(in srgb, var(--warning, #d97706) 14%, transparent);
-  color: var(--warning, #d97706);
+  background: color-mix(in srgb, var(--warn-mix) 14%, transparent);
+  color: var(--amber);
 }
 .project-actions-disabled-hint {
   font-size: 11.5px;
@@ -220,8 +220,8 @@
 }
 .od-toast-action {
   margin-top: 8px;
-  background: color-mix(in srgb, var(--accent, #4f46e5) 16%, transparent);
-  border: 1px solid color-mix(in srgb, var(--accent, #4f46e5) 34%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 34%, var(--border));
   color: var(--text);
   font-size: 11.5px;
   font-weight: 600;
@@ -230,7 +230,7 @@
   cursor: pointer;
 }
 .od-toast-action:hover {
-  background: color-mix(in srgb, var(--accent, #4f46e5) 24%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 24%, transparent);
 }
 .od-toast.od-toast-browser-snapshot .od-toast-details {
   margin-top: 6px;
@@ -681,7 +681,7 @@
   background: var(--bg-muted);
   color: var(--text-muted);
 }
-.routines-status-running { background: #f3eddc; color: #8a6a1a; }
+.routines-status-running { background: #f3eddc; color: var(--amber); }
 .routines-status-queued { background: #ece9e2; color: var(--text-muted); }
 .routines-status-succeeded { background: #e3efe6; color: #2e7d5b; }
 .routines-status-failed { background: #f6dfdc; color: #b3382b; }
@@ -742,7 +742,7 @@
 .newproj-aspect-pill:hover { color: var(--text); background: var(--bg-subtle); }
 .newproj-aspect-pill.active {
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-fg);
   background: var(--accent-tint);
 }
 .newproj-aspect-icon {
@@ -790,7 +790,7 @@
   font-size: 9px;
   padding: 1px 5px;
   background: var(--accent-tint);
-  color: var(--accent);
+  color: var(--accent-fg);
   border-radius: var(--radius-xs);
   margin-left: 6px;
 }
@@ -1147,7 +1147,7 @@
 }
 .app .msg.user .user-text {
   padding: 8px 12px;
-  border: 1px solid color-mix(in srgb, var(--selected) 88%, #000);
+  border: 1px solid color-mix(in srgb, var(--selected-mix) 88%, #000);
   border-radius: 14px 14px 4px 14px;
   background: var(--selected);
   color: #fff;
@@ -1647,22 +1647,22 @@
   margin-right: 8px;
 }
 .app .composer-shell:focus-within {
-  border-color: color-mix(in srgb, var(--accent) 34%, var(--border-strong));
+  border-color: color-mix(in srgb, var(--accent-mix) 34%, var(--border-strong));
   box-shadow:
     0 1px 2px color-mix(in srgb, var(--text) 6%, transparent),
-    0 0 0 1px color-mix(in srgb, var(--accent) 6%, transparent);
+    0 0 0 1px color-mix(in srgb, var(--accent-mix) 6%, transparent);
 }
 .chat-composer-fixed-layer .composer-shell:focus-within {
   border-color: var(--border-strong);
   box-shadow: 0 0 0 2px color-mix(in srgb, var(--text) 4%, transparent);
 }
 .app .composer.drag-active .composer-shell {
-  border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
-  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 9%, transparent);
+  border-color: color-mix(in srgb, var(--accent-mix) 42%, var(--border));
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-mix) 9%, transparent);
 }
 .chat-composer-fixed-layer .composer.drag-active .composer-shell {
-  border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
-  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 9%, transparent);
+  border-color: color-mix(in srgb, var(--accent-mix) 42%, var(--border));
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent-mix) 9%, transparent);
 }
 /* QuickSwitcher owns the modal input while open. The fixed composer normally
    restores pointer-events on its child .composer, so suspend that child too. */
@@ -2073,7 +2073,7 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
 }
 .app .ws-tab .tab-icon,
 .app .ws-tab.active .tab-icon {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .app .ws-body {
   border: 0;
@@ -2500,16 +2500,16 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
     color 200ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 .app .handoff-path-button:hover:not(:disabled) {
-  border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
-  background: color-mix(in srgb, var(--accent) 8%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 30%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 8%, var(--bg-panel));
 }
 .app .handoff-path-button:disabled {
   cursor: not-allowed;
   opacity: 0.55;
 }
 .app .handoff-path-button.copied {
-  border-color: color-mix(in srgb, var(--accent) 50%, var(--border));
-  background: color-mix(in srgb, var(--accent) 10%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 50%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 10%, var(--bg-panel));
 }
 .app .handoff-path-button-main,
 .app .handoff-path-button-icon {
@@ -2526,7 +2526,7 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
   height: 20px;
   flex: 0 0 20px;
   border-radius: var(--radius-sm);
-  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 8%, transparent);
   color: var(--text);
 }
 .app .handoff-path-button-label {
@@ -2567,7 +2567,7 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
   background: color-mix(in srgb, var(--text-muted) 8%, transparent);
 }
 .app .handoff-menu-item.active {
-  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 10%, transparent);
 }
 .app .handoff-menu-item.dim {
   opacity: 0.62;
@@ -2624,13 +2624,13 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
   background: color-mix(in srgb, var(--bg-panel) 92%, var(--text) 4%);
 }
 .app .handoff-target-card:hover {
-  border-color: color-mix(in srgb, var(--accent) 28%, var(--border));
-  background: color-mix(in srgb, var(--accent) 8%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 28%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 8%, var(--bg-panel));
 }
 .app .handoff-target-card.active,
 .app .handoff-target-card.copied {
-  border-color: color-mix(in srgb, var(--accent) 50%, var(--border));
-  background: color-mix(in srgb, var(--accent) 10%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 50%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 10%, var(--bg-panel));
 }
 .app .handoff-target-card .agent-icon {
   color: var(--text);
@@ -2683,7 +2683,7 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   color: var(--text);
-  background: color-mix(in srgb, var(--accent) 7%, var(--bg-panel));
+  background: color-mix(in srgb, var(--accent-mix) 7%, var(--bg-panel));
   font-size: 11.5px;
   font-weight: 650;
   text-decoration: none;
@@ -2691,8 +2691,8 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
     border-color 200ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 .app .handoff-amr-link:hover {
-  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
-  background: color-mix(in srgb, var(--accent) 12%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 35%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 12%, var(--bg-panel));
 }
 .app .handoff-amr-link .agent-icon {
   flex: 0 0 auto;
@@ -2722,22 +2722,22 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
 }
 .app .handoff-framework-chip:hover {
   color: var(--text);
-  border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
-  background: color-mix(in srgb, var(--accent) 7%, transparent);
+  border-color: color-mix(in srgb, var(--accent-mix) 30%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 7%, transparent);
 }
 .app .handoff-framework-chip.active {
   color: var(--accent-strong);
-  border-color: color-mix(in srgb, var(--accent) 78%, var(--border));
-  background: color-mix(in srgb, var(--accent) 18%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 78%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 18%, var(--bg-panel));
   box-shadow:
-    0 0 0 1px color-mix(in srgb, var(--accent) 18%, transparent),
-    0 1px 2px rgba(180, 90, 59, 0.14);
+    0 0 0 1px color-mix(in srgb, var(--accent-mix) 18%, transparent),
+    0 1px 2px rgba(15, 18, 25, 0.14);
   font-weight: 700;
 }
 .app .handoff-framework-chip.active:hover {
   color: var(--accent-strong);
-  border-color: color-mix(in srgb, var(--accent) 88%, var(--border));
-  background: color-mix(in srgb, var(--accent) 22%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 88%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 22%, var(--bg-panel));
 }
 .app .handoff-menu-divider {
   height: 1px;
@@ -2786,8 +2786,8 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
   border-color: var(--border-strong, var(--border));
 }
 .project-ds-picker-trigger.picked {
-  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
-  background: color-mix(in srgb, var(--accent) 8%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 45%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 8%, var(--bg-panel));
   color: var(--text-strong, var(--text));
 }
 .project-ds-picker-trigger:disabled {
@@ -2888,15 +2888,15 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
   color: var(--text-strong);
 }
 .project-ds-picker-action--primary {
-  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 40%, var(--border));
   background: var(--accent-tint);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .project-ds-picker-action--primary:hover,
 .project-ds-picker-action--primary:focus-visible {
-  background: color-mix(in srgb, var(--accent) 16%, var(--bg-panel));
+  background: color-mix(in srgb, var(--accent-mix) 16%, var(--bg-panel));
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .project-ds-picker-body {
   display: grid;
@@ -2945,7 +2945,7 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
   background: color-mix(in srgb, var(--text-muted) 8%, transparent);
 }
 .project-ds-picker-option.active {
-  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 10%, transparent);
 }
 .project-ds-picker-option-head {
   display: flex;
@@ -2996,7 +2996,7 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--accent);
+  color: var(--accent-fg);
   flex: 0 0 auto;
 }
 .project-ds-picker-empty {
@@ -3033,7 +3033,7 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
   border: 1px solid var(--border);
   border-radius: var(--radius-pill);
   background: var(--bg-panel);
-  color: var(--accent);
+  color: var(--accent-fg);
   font-size: 12px;
   font-weight: 650;
   cursor: pointer;
@@ -3042,8 +3042,8 @@ body.od-quick-switcher-open .chat-composer-fixed-layer .composer-send:disabled {
     border-color 160ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 .project-ds-picker-preview-open:hover {
-  background: color-mix(in srgb, var(--accent) 8%, var(--bg-panel));
-  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 8%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 35%, var(--border));
 }
 .design-system-kit-preview-loading {
   display: flex;

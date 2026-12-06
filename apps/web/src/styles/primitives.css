@@ -19,10 +19,10 @@ button.primary {
   gap: 6px;
   background: var(--accent);
   border-color: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
   font-weight: 500;
   line-height: 1.2;
-  box-shadow: 0 1px 0 rgba(180, 90, 59, 0.18) inset, var(--shadow-xs);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.12) inset, var(--shadow-xs);
 }
 button.primary:hover:not(:disabled) {
   background: var(--accent-hover);
@@ -35,7 +35,7 @@ button.primary-ghost {
   gap: 6px;
   background: var(--bg-panel);
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-fg);
   font-weight: 500;
   line-height: 1.2;
 }
@@ -100,6 +100,15 @@ button.subtle:hover:not(:disabled) { background: var(--bg-muted); }
 
 button.icon-btn { padding: 6px 10px; font-size: 13px; }
 button:disabled { opacity: 0.5; cursor: not-allowed; }
+/* Nanis (anti-marrón): en oscuro un naranja a media opacidad sobre negro es marrón;
+   deshabilitado = gris de escala opaco. */
+[data-theme="dark"] button.primary:disabled {
+  opacity: 1;
+  background: var(--bg-muted);
+  border-color: var(--border-strong);
+  color: var(--text-soft);
+  box-shadow: none;
+}
 
 .od-tooltip {
   position: relative;
@@ -287,12 +296,12 @@ textarea { resize: vertical; font-family: inherit; }
 }
 .od-select-option.selected {
   color: var(--text);
-  background: color-mix(in srgb, var(--selected) 9%, var(--bg-subtle));
+  background: color-mix(in srgb, var(--selected-mix) 9%, var(--bg-subtle));
   font-weight: 600;
 }
 .od-select-option.selected:hover:not(:disabled),
 .od-select-option.selected.active:not(:disabled) {
-  background: color-mix(in srgb, var(--selected) 13%, var(--bg-subtle));
+  background: color-mix(in srgb, var(--selected-mix) 13%, var(--bg-subtle));
 }
 .od-select-option:disabled {
   opacity: 0.45;

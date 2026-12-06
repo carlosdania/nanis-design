@@ -188,8 +188,8 @@
 }
 .mention-item[aria-selected='true'] > svg,
 .mention-item.is-active > svg {
-  background: color-mix(in srgb, var(--accent) 12%, transparent);
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent-mix) 12%, transparent);
+  color: var(--accent-fg);
 }
 .mention-meta {
   min-width: 0;
@@ -267,12 +267,12 @@
    so they line up with attachment chips. */
 .staged-skills-row { gap: 6px; flex-wrap: wrap; }
 .staged-chip.staged-skill {
-  background: color-mix(in oklab, var(--accent) 8%, var(--bg-subtle));
-  border-color: color-mix(in oklab, var(--accent) 28%, var(--border));
+  background: color-mix(in oklab, var(--accent-mix) 8%, var(--bg-subtle));
+  border-color: color-mix(in oklab, var(--accent-mix) 28%, var(--border));
 }
-.staged-chip.staged-skill .staged-icon { color: var(--accent); }
+.staged-chip.staged-skill .staged-icon { color: var(--accent-fg); }
 .staged-chip.staged-skill-user {
-  background: color-mix(in oklab, var(--accent) 14%, var(--bg-subtle));
+  background: color-mix(in oklab, var(--accent-mix) 14%, var(--bg-subtle));
 }
 
 /* ===========================================================
@@ -359,8 +359,8 @@
   display: grid;
   place-items: center;
   border-radius: var(--radius);
-  background: color-mix(in oklab, var(--accent) 12%, var(--bg-subtle));
-  color: var(--accent);
+  background: color-mix(in oklab, var(--accent-mix) 12%, var(--bg-subtle));
+  color: var(--accent-fg);
 }
 
 .updater-popup__body {
@@ -418,7 +418,7 @@
 .updater-popup__button--primary {
   border-color: var(--accent);
   background: var(--accent);
-  color: #ffffff;
+  color: var(--accent-contrast);
 }
 
 @media (max-width: 560px) {
@@ -444,7 +444,7 @@
 }
 .modal-rename input[type="text"]:focus {
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-mix) 20%, transparent);
 }
 .modal-rename .row button {
   padding: 8px 18px;
@@ -460,7 +460,7 @@
 .modal-rename .row button.primary {
   background: var(--accent);
   border-color: var(--accent);
-  color: #fff;
+  color: var(--accent-contrast);
 }
 .modal-rename .row button.primary:disabled {
   opacity: 0.5;
@@ -537,9 +537,9 @@
   border-color: rgba(116, 92, 255, 0.28);
 }
 .design-card-tag.tag-slide {
-  color: #b15e00;
-  background: rgba(255, 159, 64, 0.14);
-  border-color: rgba(255, 159, 64, 0.32);
+  color: var(--amber);
+  background: var(--amber-bg);
+  border-color: color-mix(in srgb, var(--warn-mix) 32%, transparent);
 }
 .design-card-tag.tag-media {
   color: #1c8a73;
@@ -707,9 +707,9 @@
   color: var(--text);
 }
 .settings-fullscreen-toggle[aria-pressed='true'] {
-  color: var(--accent);
-  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
-  background: color-mix(in srgb, var(--accent) 10%, var(--bg-panel));
+  color: var(--accent-fg);
+  border-color: color-mix(in srgb, var(--accent-mix) 45%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 10%, var(--bg-panel));
 }
 @media (prefers-reduced-motion: reduce) {
   .settings-chrome-btn { transition: color 80ms linear, border-color 80ms linear; transform: none !important; }
@@ -1387,16 +1387,16 @@
 }
 .protocol-chip.active {
   background: var(--selected);
-  border-color: color-mix(in srgb, var(--selected) 86%, var(--text-strong));
+  border-color: color-mix(in srgb, var(--selected-mix) 86%, var(--text-strong));
   color: #fff;
   font-weight: 600;
   box-shadow:
     0 0 0 3px var(--selected-soft),
-    0 1px 2px color-mix(in srgb, var(--selected) 22%, transparent);
+    0 1px 2px color-mix(in srgb, var(--selected-mix) 22%, transparent);
 }
 .protocol-chip.active:hover {
-  background: color-mix(in srgb, var(--selected) 88%, var(--text-strong));
-  border-color: color-mix(in srgb, var(--selected) 80%, var(--text-strong));
+  background: color-mix(in srgb, var(--selected-mix) 88%, var(--text-strong));
+  border-color: color-mix(in srgb, var(--selected-mix) 80%, var(--text-strong));
   color: #fff;
 }
 
@@ -1456,7 +1456,7 @@
 .project-location-default-control input:checked + span {
   background: var(--accent-soft);
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .project-location-list {
   display: flex;
@@ -1618,9 +1618,9 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent) 70%, #000) 100%);
+  background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent-mix) 70%, #000) 100%);
   color: #fff;
-  box-shadow: 0 6px 14px color-mix(in srgb, var(--accent) 32%, transparent);
+  box-shadow: 0 6px 14px color-mix(in srgb, var(--accent-mix) 32%, transparent);
   flex-shrink: 0;
 }
 .orbit-hero-copy {
@@ -1684,12 +1684,12 @@
 }
 .orbit-state-pill.orbit-state-active {
   background: color-mix(in srgb, var(--accent-tint) 80%, var(--bg-panel));
-  border-color: color-mix(in srgb, var(--accent) 36%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 36%, var(--border));
   color: var(--accent-strong);
 }
 .orbit-state-pill.orbit-state-active .orbit-state-dot {
   background: var(--accent);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-mix) 22%, transparent);
   animation: pulse 2.4s ease-in-out infinite;
 }
 
@@ -1699,14 +1699,14 @@
   gap: 6px;
   padding: 7px 14px;
   background: var(--accent);
-  color: #fff;
+  color: var(--accent-contrast);
   border: 1px solid var(--accent);
   border-radius: var(--radius-sm);
   font-size: 12.5px;
   font-weight: 600;
   letter-spacing: 0.005em;
   cursor: pointer;
-  box-shadow: 0 1px 0 color-mix(in srgb, var(--accent-strong) 22%, transparent) inset, var(--shadow-xs);
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--accent-mix) 22%, transparent) inset, var(--shadow-xs);
   transition: background 120ms var(--ease-out), border-color 120ms var(--ease-out), transform 120ms var(--ease-out), box-shadow 120ms var(--ease-out);
 }
 .orbit-run-cta:hover:not(:disabled) {
@@ -1724,7 +1724,7 @@
   transform: none;
 }
 .orbit-run-cta.is-busy {
-  background: color-mix(in srgb, var(--accent) 75%, #000);
+  background: color-mix(in srgb, var(--accent-mix) 75%, #000);
   border-color: transparent;
 }
 .orbit-run-cta .icon-spin {
@@ -1755,7 +1755,7 @@
   transition: border-color 140ms var(--ease-out), background 140ms var(--ease-out);
 }
 .orbit-automation.is-on {
-  border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 30%, var(--border));
   background:
     linear-gradient(180deg, color-mix(in srgb, var(--accent-tint) 40%, var(--bg-panel)) 0%, var(--bg-panel) 40%);
 }
@@ -1823,8 +1823,8 @@
   padding: 8px 18px;
   font-size: 11.5px;
   color: var(--text-muted);
-  background: color-mix(in srgb, var(--accent) 5%, var(--bg-panel));
-  border-bottom: 1px solid color-mix(in srgb, var(--accent) 22%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 5%, var(--bg-panel));
+  border-bottom: 1px solid color-mix(in srgb, var(--accent-mix) 22%, var(--border));
 }
 .orbit-automation-lock-banner svg {
   color: var(--accent-strong);
@@ -1838,7 +1838,7 @@
   color: var(--accent-strong);
   padding: 2px 7px;
   border-radius: var(--radius-pill);
-  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 14%, transparent);
   flex-shrink: 0;
 }
 .orbit-automation-lock-text {
@@ -1904,7 +1904,7 @@
 .orbit-switch:hover { border-color: var(--border-strong); }
 .orbit-switch.is-on {
   background: color-mix(in srgb, var(--accent-tint) 70%, var(--bg-panel));
-  border-color: color-mix(in srgb, var(--accent) 36%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 36%, var(--border));
   color: var(--accent-strong);
 }
 .orbit-switch:focus-visible {
@@ -1925,7 +1925,7 @@
 }
 .orbit-switch:disabled.is-on .orbit-switch-track,
 .orbit-switch.is-locked.is-on .orbit-switch-track {
-  background: color-mix(in srgb, var(--accent) 35%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 35%, var(--border));
 }
 .orbit-switch-track {
   position: relative;
@@ -2022,7 +2022,7 @@
    surface elements — they just live inside the automation card now. */
 
 .orbit-automation.has-template {
-  border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 30%, var(--border));
 }
 .orbit-automation-template-row {
   /* Slightly more vertical breathing room than the switch/schedule rows
@@ -2054,16 +2054,16 @@
   padding: 4px 8px;
   margin-top: 2px;
   border-radius: var(--radius-sm);
-  background: color-mix(in srgb, #c47a2c 10%, var(--bg-panel));
-  color: #8a5217;
+  background: color-mix(in srgb, var(--warn-mix) 10%, var(--bg-panel));
+  color: var(--amber);
   font-weight: 500;
 }
 .orbit-automation-sub-warning svg {
-  color: #c47a2c;
+  color: var(--amber);
   flex-shrink: 0;
 }
 .orbit-automation-sub-warning strong {
-  color: #6c3f0f;
+  color: var(--amber);
   font-weight: 600;
 }
 .orbit-automation-sub-action {
@@ -2077,20 +2077,20 @@
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.02em;
-  color: #8a5217;
+  color: var(--amber);
   background: var(--bg-panel);
-  border: 1px solid color-mix(in srgb, #c47a2c 32%, var(--border));
+  border: 1px solid color-mix(in srgb, var(--warn-mix) 32%, var(--border));
   border-radius: var(--radius-pill);
   cursor: pointer;
   transition: border-color 120ms var(--ease-out), color 120ms var(--ease-out), background 120ms var(--ease-out);
 }
 .orbit-automation-sub-action:hover {
-  color: #6c3f0f;
-  border-color: color-mix(in srgb, #c47a2c 55%, var(--border));
-  background: color-mix(in srgb, #c47a2c 8%, var(--bg-panel));
+  color: var(--amber);
+  border-color: color-mix(in srgb, var(--warn-mix) 55%, var(--border));
+  background: color-mix(in srgb, var(--warn-mix) 8%, var(--bg-panel));
 }
 .orbit-automation-sub-action:focus-visible {
-  outline: 2px solid color-mix(in srgb, #c47a2c 65%, var(--accent));
+  outline: 2px solid var(--selected);
   outline-offset: 2px;
 }
 
@@ -2133,8 +2133,8 @@
 }
 .orbit-template-select-input:focus-visible {
   outline: none;
-  border-color: color-mix(in srgb, var(--accent) 50%, var(--border));
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent);
+  border-color: color-mix(in srgb, var(--accent-mix) 50%, var(--border));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-mix) 18%, transparent);
 }
 .orbit-template-select-input:disabled {
   /* While the skill registry is loading we show a progress cursor; the
@@ -2231,7 +2231,7 @@
 }
 .orbit-trigger-pill.orbit-trigger-scheduled {
   background: color-mix(in srgb, var(--accent-tint) 80%, var(--bg-panel));
-  border-color: color-mix(in srgb, var(--accent) 36%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 36%, var(--border));
   color: var(--accent-strong);
 }
 
@@ -2352,7 +2352,7 @@
   align-items: center;
   gap: 18px;
   padding: 16px 20px;
-  border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--border));
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 30%, var(--border));
   border-radius: var(--radius);
   background:
     radial-gradient(120% 160% at 0% 50%, color-mix(in srgb, var(--accent-tint) 90%, transparent) 0%, transparent 60%),
@@ -2371,7 +2371,7 @@
   width: 160px;
   height: 160px;
   border-radius: 50%;
-  border: 1px solid color-mix(in srgb, var(--accent) 18%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 18%, transparent);
   pointer-events: none;
   z-index: 0;
 }
@@ -2393,7 +2393,7 @@
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  border: 1px dashed color-mix(in srgb, var(--accent) 42%, transparent);
+  border: 1px dashed color-mix(in srgb, var(--accent-mix) 42%, transparent);
 }
 .orbit-config-gate-ring-outer {
   inset: 0;
@@ -2402,7 +2402,7 @@
 .orbit-config-gate-ring-inner {
   inset: 9px;
   border-style: solid;
-  border-color: color-mix(in srgb, var(--accent) 26%, transparent);
+  border-color: color-mix(in srgb, var(--accent-mix) 26%, transparent);
   animation: orbitFirstrunSpin 16s linear infinite reverse;
 }
 .orbit-config-gate-icon {
@@ -2412,9 +2412,9 @@
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent) 70%, #000) 100%);
+  background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent-mix) 70%, #000) 100%);
   color: var(--btn-primary-fg, #fff);
-  box-shadow: 0 4px 10px color-mix(in srgb, var(--accent) 32%, transparent);
+  box-shadow: 0 4px 10px color-mix(in srgb, var(--accent-mix) 32%, transparent);
 }
 @media (prefers-reduced-motion: reduce) {
   .orbit-config-gate-ring { animation: none !important; }
@@ -2465,17 +2465,17 @@
   font-weight: 600;
   letter-spacing: 0.005em;
   color: var(--btn-primary-fg, #fff);
-  background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent) 70%, #000) 100%);
-  border: 1px solid color-mix(in srgb, var(--accent) 60%, transparent);
+  background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent-mix) 70%, #000) 100%);
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 60%, transparent);
   border-radius: var(--radius-pill);
   cursor: pointer;
   transition: transform 140ms var(--ease-out), box-shadow 140ms var(--ease-out), filter 140ms var(--ease-out);
-  box-shadow: 0 6px 14px color-mix(in srgb, var(--accent) 22%, transparent);
+  box-shadow: 0 6px 14px color-mix(in srgb, var(--accent-mix) 22%, transparent);
 }
 .orbit-config-gate-action:hover {
   transform: translateY(-1px);
   filter: brightness(1.05);
-  box-shadow: 0 10px 20px color-mix(in srgb, var(--accent) 28%, transparent);
+  box-shadow: 0 10px 20px color-mix(in srgb, var(--accent-mix) 28%, transparent);
 }
 .orbit-config-gate-action:focus-visible {
   outline: 2px solid var(--accent-strong);

@@ -120,7 +120,7 @@
 .itemActive,
 .itemActive:hover {
   background: var(--accent-tint);
-  border-color: color-mix(in srgb, var(--accent) 24%, transparent);
+  border-color: color-mix(in srgb, var(--accent-mix) 24%, transparent);
 }
 
 .itemThumb {

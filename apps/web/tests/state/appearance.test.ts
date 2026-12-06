@@ -84,12 +84,22 @@ describe('applyAppearanceToDocument', () => {
     expect(document.documentElement.style.getPropertyValue('--accent-hover')).toContain('#ef4444');
   });
 
-  it('falls back to the default accent when no valid accent is configured', () => {
+  it('falls back to the house accent (theme tokens, no inline override) when no valid accent is configured', () => {
     document.documentElement.style.setProperty('--accent', '#4f46e5');
 
     applyAppearanceToDocument({ theme: 'system', accentColor: 'not-a-color' });
 
     expect(document.documentElement.hasAttribute('data-theme')).toBe(false);
-    expect(document.documentElement.style.getPropertyValue('--accent')).toBe(DEFAULT_ACCENT_COLOR);
+    expect(document.documentElement.style.getPropertyValue('--accent')).toBe('');
+  });
+
+  it('treats the house accent and the legacy Open Design default as theme-driven', () => {
+    for (const color of [DEFAULT_ACCENT_COLOR, '#C96442']) {
+      applyAppearanceToDocument({ theme: 'dark', accentColor: '#4F46E5' });
+      applyAppearanceToDocument({ theme: 'dark', accentColor: color });
+      expect(document.documentElement.style.getPropertyValue('--accent')).toBe('');
+      expect(document.documentElement.style.getPropertyValue('--accent-soft')).toBe('');
+      expect(document.documentElement.style.getPropertyValue('--accent-mix')).toBe('');
+    }
   });
 });

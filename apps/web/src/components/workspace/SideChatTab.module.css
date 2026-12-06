@@ -24,7 +24,7 @@
 .bannerIcon {
   flex: 0 0 auto;
   display: inline-flex;
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 
 .pane {

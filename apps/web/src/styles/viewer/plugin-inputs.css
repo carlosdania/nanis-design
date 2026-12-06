@@ -57,9 +57,9 @@
   gap: 12px;
   margin: 2px 14px 14px;
   padding: 12px 14px;
-  border: 1px solid color-mix(in srgb, var(--warning, #d97706) 30%, var(--border));
+  border: 1px solid color-mix(in srgb, var(--warn-mix) 30%, var(--border));
   border-radius: var(--radius);
-  background: color-mix(in srgb, var(--warning, #d97706) 8%, var(--bg-panel));
+  background: color-mix(in srgb, var(--warn-mix) 8%, var(--bg-panel));
   color: var(--text);
 }
 .settings-skills .skills-edit-builtin-warning p {
@@ -283,7 +283,7 @@
 }
 
 .json-key {
-	color: var(--accent);
+	color: var(--accent-fg);
 }
 
 .json-string {
@@ -346,7 +346,7 @@
 
 	background: var(--accent-tint);
 
-	color: var(--accent);
+	color: var(--accent-fg);
 
 	flex-shrink: 0;
 }

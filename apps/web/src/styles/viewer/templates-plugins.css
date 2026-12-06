@@ -286,7 +286,7 @@
   background: color-mix(in srgb, var(--bg) 70%, transparent);
 }
 .mcp-agent-support-unsupported {
-  color: color-mix(in srgb, var(--danger, #d54) 85%, var(--text));
+  color: var(--red);
 }
 
 .mcp-rows {
@@ -605,7 +605,7 @@
   line-height: 1.5;
 }
 .mcp-oauth-fallback .md-link {
-  color: var(--accent);
+  color: var(--accent-fg);
   text-decoration: underline;
   text-underline-offset: 2px;
 }
@@ -658,7 +658,7 @@
 .plugin-trust-badge--restricted {
   --trust-fg: var(--amber);
   --trust-bg: var(--amber-bg);
-  --trust-border: color-mix(in srgb, var(--amber) 28%, var(--border));
+  --trust-border: color-mix(in srgb, var(--warn-mix) 28%, var(--border));
 }
 .plugin-trust-badge--overlay {
   --trust-fg: #fff;
@@ -707,7 +707,7 @@
   margin-top: 6px;
 }
 .xai-oauth-warning strong {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .xai-oauth-warning em {
   font-style: normal;
@@ -820,7 +820,7 @@
   appearance: none;
   border: 1px solid var(--accent);
   background: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
   padding: 6px 14px;
   border-radius: var(--radius-sm, 6px);
   font-size: 12.5px;
@@ -952,7 +952,7 @@
   font-size: 10.5px;
 }
 .plugin-loop-home__card-byline-source:hover {
-  color: var(--accent);
+  color: var(--accent-fg);
   border-color: var(--border);
   background: var(--bg-subtle);
 }
@@ -994,7 +994,7 @@
 }
 .plugin-loop-home__card-action:hover:not(:disabled) {
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .plugin-loop-home__card-action:disabled {
   opacity: 0.6;
@@ -1020,7 +1020,7 @@
 }
 .plugin-loop-home__card-details:hover {
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .plugin-loop-home__card-details:focus-visible {
   outline: 2px solid var(--accent);
@@ -1065,7 +1065,7 @@
   border-bottom: 1px solid var(--border);
   background: linear-gradient(
     180deg,
-    color-mix(in srgb, var(--accent) 7%, var(--bg-panel)) 0%,
+    color-mix(in srgb, var(--accent-mix) 7%, var(--bg-panel)) 0%,
     var(--bg-panel) 100%
   );
 }
@@ -1237,7 +1237,7 @@
   height: 6px;
   border-radius: 50%;
   background: var(--accent);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-mix) 25%, transparent);
 }
 .plugin-details-modal__hero-tabs {
   display: inline-flex;
@@ -1337,7 +1337,7 @@
   transition: color 120ms var(--ease-out), border-color 120ms var(--ease-out), background 120ms var(--ease-out);
 }
 .plugin-details-modal__hero-popout:hover {
-  color: var(--accent);
+  color: var(--accent-fg);
   border-color: var(--accent);
   background: var(--accent-tint);
 }
@@ -1443,7 +1443,7 @@
   cursor: pointer;
 }
 .plugin-details-modal__chip-btn:hover {
-  color: var(--accent);
+  color: var(--accent-fg);
   border-color: var(--accent);
 }
 .plugin-details-modal__query {
@@ -1519,8 +1519,8 @@
   color: rgb(90, 60, 160);
 }
 .plugin-details-modal__badge.is-failure {
-  background: rgba(200, 120, 0, 0.1);
-  color: rgb(160, 90, 0);
+  background: var(--amber-bg);
+  color: var(--amber);
 }
 .plugin-details-modal__badge.is-required {
   background: rgba(200, 60, 60, 0.1);
@@ -1713,7 +1713,7 @@
   font: inherit;
 }
 .settings-skills .skills-row-summary-btn:hover .skills-row-summary-name {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .settings-skills .skills-row-summary-btn:focus-visible {
   outline: 2px solid var(--accent);
@@ -1731,8 +1731,8 @@
   flex-shrink: 0;
 }
 .settings-skills .skills-row-expanded .skills-row-icon {
-  background: color-mix(in srgb, var(--accent) 14%, transparent);
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent-mix) 14%, transparent);
+  color: var(--accent-fg);
 }
 .settings-skills .skills-row-summary {
   flex: 1;
@@ -1772,9 +1772,9 @@
   font-weight: 500;
 }
 .settings-skills .skills-row-summary-source {
-  color: var(--accent);
-  border-color: color-mix(in srgb, var(--accent) 50%, transparent);
-  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  color: var(--accent-fg);
+  border-color: color-mix(in srgb, var(--accent-mix) 50%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 8%, transparent);
 }
 .settings-skills .skills-row-summary-category {
   /* Soft tinted pill so the category is visually distinct from the
@@ -1782,9 +1782,9 @@
    * neutral border when --accent-2 is not defined by the active theme. */
   text-transform: none;
   letter-spacing: 0.02em;
-  color: color-mix(in srgb, var(--accent) 80%, var(--text-muted));
-  border-color: color-mix(in srgb, var(--accent) 25%, transparent);
-  background: color-mix(in srgb, var(--accent) 5%, transparent);
+  color: color-mix(in srgb, var(--accent-mix) 80%, var(--text-muted));
+  border-color: color-mix(in srgb, var(--accent-mix) 25%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 5%, transparent);
 }
 .settings-skills .skills-row-summary-desc {
   display: block;
@@ -1803,7 +1803,7 @@
   height: 22px;
   border-radius: 50%;
   background: var(--accent-tint);
-  color: var(--accent);
+  color: var(--accent-fg);
   font-size: 11.5px;
   font-weight: 600;
   flex-shrink: 0;
@@ -1995,7 +1995,7 @@
   font-size: 11.5px;
 }
 .plugin-details-modal__ext-link:hover {
-  color: var(--accent);
+  color: var(--accent-fg);
   border-color: var(--border);
   background: var(--bg-subtle);
 }
@@ -2030,7 +2030,7 @@
   gap: 6px;
   border: 1px solid var(--accent);
   background: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
   padding: 7px 16px;
   border-radius: var(--radius-sm, 6px);
   font-size: 12.5px;

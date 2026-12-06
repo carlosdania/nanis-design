@@ -68,7 +68,7 @@
 .plugin-share-trigger--solo[aria-expanded='true'] {
   background: var(--accent-tint);
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .plugin-share-popover {
   position: absolute;
@@ -157,7 +157,7 @@
     var(--accent-tint) 0%,
     var(--bg-subtle) 100%
   );
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .plugin-byline__meta {
   display: flex;
@@ -203,7 +203,7 @@
   transition: color 120ms var(--ease-out);
 }
 .plugin-byline__link:hover {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 
 /* Plugins section composite — wraps InlinePluginsRail + ContextChipStrip +
@@ -265,7 +265,7 @@
 }
 .inline-plugins-rail--strip .inline-plugins-rail__card:hover:not(:disabled) {
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .inline-plugins-rail--strip .inline-plugins-rail__card:disabled {
   opacity: 0.55;
@@ -563,7 +563,7 @@ select.plugin-inputs-form__input {
 .composer-shell .plugins-section__active {
   gap: 7px;
   padding: 7px;
-  border: 1px solid color-mix(in srgb, var(--accent) 10%, var(--border-soft));
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 10%, var(--border-soft));
   border-radius: var(--radius-sm);
   background: color-mix(in srgb, var(--bg-subtle) 64%, var(--bg-panel));
   box-shadow: inset 0 1px 0 color-mix(in srgb, var(--bg-panel) 82%, transparent);
@@ -646,7 +646,7 @@ select.plugin-inputs-form__input {
   box-shadow: inset 0 1px 0 color-mix(in srgb, var(--bg-panel) 88%, transparent);
 }
 .composer-shell .plugin-inputs-form__input:hover:not(:focus) {
-  border-color: color-mix(in srgb, var(--accent) 24%, var(--border-strong));
+  border-color: color-mix(in srgb, var(--accent-mix) 24%, var(--border-strong));
 }
 .composer-shell .plugin-inputs-form__input:focus {
   border-color: var(--selected);

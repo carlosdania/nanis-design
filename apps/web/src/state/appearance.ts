@@ -6,19 +6,30 @@ const ACCENT_VARS = [
   '--accent-soft',
   '--accent-tint',
   '--accent-hover',
+  '--accent-mix',
+  '--accent-contrast',
+  '--accent-fg',
 ] as const;
 
-export const DEFAULT_ACCENT_COLOR = '#c96442';
+// Nanis: el acento por defecto es el de la casa (Brasa v2 de la NaniSuite). Con él NO se fija
+// nada en línea: manda el tema (tokens.css), que en claro usa primario negro y en oscuro el
+// naranja opaco #ff5a1f con tinta negra. #c96442 era el defecto de Open Design y está guardado
+// en la config de quien ya usaba el motor: se trata como el de la casa.
+export const DEFAULT_ACCENT_COLOR = '#ff5a1f';
+const LEGACY_DEFAULT_ACCENT_COLOR = '#c96442';
 export const ACCENT_SWATCHES = [
   DEFAULT_ACCENT_COLOR,
   '#2563eb',
   '#7c3aed',
   '#059669',
   '#dc2626',
-  '#d97706',
   '#0891b2',
   '#db2777',
 ] as const;
+
+export function isHouseAccent(color: string): boolean {
+  return color === DEFAULT_ACCENT_COLOR || color === LEGACY_DEFAULT_ACCENT_COLOR;
+}
 
 export function normalizeAccentColor(value: unknown): string | null {
   if (typeof value !== 'string') return null;
@@ -38,6 +49,9 @@ function accentVars(accentColor: string): Record<(typeof ACCENT_VARS)[number], s
     '--accent-soft': `color-mix(in srgb, ${accentColor} 22%, var(--bg-panel))`,
     '--accent-tint': `color-mix(in srgb, ${accentColor} 12%, var(--bg-panel))`,
     '--accent-hover': `color-mix(in srgb, ${accentColor} 90%, var(--text-strong))`,
+    '--accent-mix': accentColor,
+    '--accent-contrast': '#ffffff',
+    '--accent-fg': accentColor,
   };
 }
 
@@ -56,6 +70,10 @@ export function applyAppearanceToDocument({
   }
 
   const normalized = resolveAccentColor(accentColor);
+  if (isHouseAccent(normalized)) {
+    for (const name of ACCENT_VARS) root.style.removeProperty(name);
+    return;
+  }
   const vars = accentVars(normalized);
   for (const name of ACCENT_VARS) {
     root.style.setProperty(name, vars[name]);

@@ -97,7 +97,7 @@
   font-size: 12px;
 }
 .new-project-modal__status.error {
-  border-color: color-mix(in oklab, var(--danger, #d4543b) 45%, var(--border));
-  background: color-mix(in oklab, var(--danger, #d4543b) 10%, var(--bg-panel));
-  color: var(--danger, #d4543b);
+  border-color: color-mix(in oklab, var(--red) 45%, var(--border));
+  background: color-mix(in oklab, var(--red) 10%, var(--bg-panel));
+  color: var(--red);
 }

@@ -3962,7 +3962,8 @@ describe('SettingsDialog appearance interactions', () => {
     );
 
     expect(screen.getByRole('radio', { name: 'Default accent color' }).getAttribute('aria-checked')).toBe('true');
-    expect(document.documentElement.style.getPropertyValue('--accent')).toBe('#c96442');
+    // Nanis: el acento de la casa no se fija en línea (manda el tema).
+    expect(document.documentElement.style.getPropertyValue('--accent')).toBe('');
   });
 
   it('live previews explicit themes and removes the explicit document theme when switching back to System', () => {
@@ -4154,12 +4155,12 @@ describe('SettingsDialog appearance interactions', () => {
 
     fireEvent.click(screen.getByRole('radio', { name: 'Default accent color' }));
 
-    expect(document.documentElement.style.getPropertyValue('--accent')).toBe('#c96442');
+    expect(document.documentElement.style.getPropertyValue('--accent')).toBe('');
 
     await waitForPersist(
       onPersist,
       expect.objectContaining({
-        accentColor: '#c96442',
+        accentColor: '#ff5a1f',
       }),
       {},
     );

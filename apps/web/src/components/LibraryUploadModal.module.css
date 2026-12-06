@@ -80,10 +80,10 @@
 }
 .dropzone[data-drag='true'] {
   border-color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 8%, var(--bg-elevated));
+  background: color-mix(in srgb, var(--accent-mix) 8%, var(--bg-elevated));
 }
 .dropIcon {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .dropTitle {
   margin: 4px 0 0;
@@ -92,7 +92,7 @@
   color: var(--text);
 }
 .dropLink {
-  color: var(--accent);
+  color: var(--accent-fg);
   text-decoration: underline;
 }
 .dropHint {

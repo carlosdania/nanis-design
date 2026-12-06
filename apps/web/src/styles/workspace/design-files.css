@@ -416,7 +416,7 @@
 }
 .df-plugin-install:hover:not(:disabled) {
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .df-plugin-install:disabled {
   cursor: not-allowed;
@@ -438,7 +438,7 @@
   font-size: 12px;
 }
 .df-inline-notice a {
-  color: var(--accent);
+  color: var(--accent-fg);
   text-decoration: underline;
   text-underline-offset: 2px;
   word-break: break-all;
@@ -500,7 +500,7 @@
 .df-row-check[aria-checked="true"] .df-row-check-box {
   border-color: var(--accent-strong);
   background: var(--accent-strong);
-  color: #fff;
+  color: var(--accent-contrast);
 }
 .df-row.selected .df-row-check .df-row-check-box {
   border-color: rgba(255, 255, 255, 0.62);
@@ -529,7 +529,7 @@
 .df-row-icon[data-kind="folder"] { background: var(--bg-muted); color: var(--text-soft); }
 .df-row-icon[data-kind="html"] { background: var(--accent-tint); color: var(--accent-strong); }
 .df-row-icon[data-kind="image"] { background: var(--green-bg); color: var(--green); }
-.df-row-icon[data-kind="code"] { background: #fff7d8; color: #8c6700; }
+.df-row-icon[data-kind="code"] { background: #fff7d8; color: var(--amber); }
 .df-row-icon[data-kind="text"] { background: var(--bg-subtle); color: var(--text-muted); }
 .df-row-icon[data-kind="sketch"] { background: var(--purple-bg); color: var(--purple); }
 .df-row-icon[data-kind="stylesheet"] { background: var(--blue-bg); color: var(--blue, var(--accent-strong)); }
@@ -752,7 +752,7 @@
   flex-direction: column;
   justify-content: center;
   gap: 10px;
-  background: color-mix(in srgb, var(--accent) 3.5%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 3.5%, transparent);
   border-top: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
 }
 .df-drop-hint {
@@ -791,18 +791,18 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .df-useful-info-head > svg {
   flex: 0 0 auto;
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .df-useful-info-label {
   font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .df-useful-info-tip {
   font-size: 13px;
@@ -817,7 +817,7 @@
   text-underline-offset: 2px;
 }
 .df-tip-link:hover {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .df-tip-caret {
   display: inline-block;
@@ -851,7 +851,7 @@
   justify-content: center;
   border: 2px dashed var(--accent);
   border-radius: var(--radius);
-  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 10%, transparent);
 }
 .df-drop-overlay-card {
   display: flex;
@@ -866,7 +866,7 @@
   text-align: center;
 }
 .df-drop-overlay-card svg {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .df-drop-overlay-card .label {
   font-size: 11px;
@@ -919,7 +919,7 @@
    over the iframe: painting a semi-transparent fill on top of a sandboxed
    iframe makes Chromium/Electron repaint the iframe white on hover. */
 .df-preview-thumb.is-openable:hover {
-  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 45%, var(--border));
 }
 .df-preview-thumb-open {
   position: absolute;
@@ -990,7 +990,7 @@
 .df-preview-open-cta:hover {
   background: var(--bg-panel);
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .df-preview-open-cta:focus-visible {
   outline: 2px solid var(--accent);
@@ -1005,7 +1005,7 @@
   color: var(--text-muted);
   text-decoration: none;
 }
-.df-preview-download:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.df-preview-download:hover { color: var(--accent-fg); text-decoration: underline; text-underline-offset: 2px; }
 .df-preview-name {
   font-size: 14px;
   font-weight: 600;

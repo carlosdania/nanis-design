@@ -93,7 +93,7 @@
 .chat-project-header-title .title:focus,
 .chat-project-header-title .title:focus-visible {
   background: var(--bg);
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 45%, var(--border));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent-mix) 45%, var(--border));
 }
 /* Type label as a refined, fixed-size chip: it never shrinks or wraps, so
    the title (flex 0 1) always truncates first and the type stays legible. */
@@ -426,9 +426,9 @@
   flex: 0 0 auto;
   padding: 1px 5px;
   border-radius: var(--radius-sm);
-  border: 1px solid color-mix(in srgb, var(--accent) 20%, var(--border));
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 20%, var(--border));
   background: color-mix(in srgb, var(--accent-tint) 72%, var(--bg));
-  color: color-mix(in srgb, var(--accent) 72%, var(--text-strong));
+  color: color-mix(in srgb, var(--accent-mix) 72%, var(--text-strong));
   font-size: 9px;
   font-weight: 600;
   line-height: 12px;
@@ -481,10 +481,10 @@
 }
 .msg-plugin-chip--action:hover {
   background: var(--bg-panel);
-  border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 42%, var(--border));
 }
 .msg-plugin-chip--action:focus-visible {
-  outline: 2px solid color-mix(in srgb, var(--accent) 38%, transparent);
+  outline: 2px solid color-mix(in srgb, var(--accent-mix) 38%, transparent);
   outline-offset: 2px;
 }
 .msg-plugin-chip__dot {
@@ -519,8 +519,8 @@
   border-color: color-mix(in srgb, var(--text-muted) 18%, var(--border));
 }
 .msg-plugin-chip--workspace-browser .msg-plugin-chip__icon {
-  background: color-mix(in srgb, var(--accent) 10%, var(--bg-subtle));
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent-mix) 10%, var(--bg-subtle));
+  color: var(--accent-fg);
 }
 .msg-plugin-chip__label {
   display: inline-flex;
@@ -673,8 +673,8 @@
   align-items: center;
   justify-content: center;
   flex: 0 0 auto;
-  color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--accent-fg);
+  background: color-mix(in srgb, var(--accent-mix) 12%, transparent);
 }
 .user-status-card__copy {
   min-width: 0;
@@ -736,7 +736,7 @@
   padding: 2px 8px;
   font-size: 11px;
   background: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
   border-radius: var(--radius-xs);
 }
 /* =====================================================================
@@ -778,12 +778,12 @@
 }
 .run-error__icon svg { width: 13px; height: 13px; }
 .run-error[data-tone='warn'] .run-error__icon {
-  background: color-mix(in srgb, var(--amber) 14%, transparent);
+  background: color-mix(in srgb, var(--warn-mix) 14%, transparent);
   color: var(--amber);
 }
 .run-error[data-tone='brand'] .run-error__icon {
-  background: color-mix(in srgb, var(--accent) 14%, transparent);
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent-mix) 14%, transparent);
+  color: var(--accent-fg);
 }
 .run-error__copy { min-width: 0; flex: 1 1 auto; }
 .run-error__title {
@@ -908,7 +908,7 @@
   cursor: pointer;
   border: 1px solid var(--accent);
   background: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
   font: inherit;
   font-size: 12.5px;
   font-weight: 600;
@@ -956,7 +956,7 @@
   cursor: pointer;
   border: 1px solid var(--accent);
   background: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
   font: inherit;
   font-weight: 600;
   padding: 6px 14px;
@@ -1012,8 +1012,8 @@
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: color-mix(in srgb, var(--accent) 16%, transparent);
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent-mix) 16%, transparent);
+  color: var(--accent-fg);
   font-weight: 700;
   font-size: 13px;
 }
@@ -1038,9 +1038,9 @@
   line-height: 1.4;
   padding: 3px 8px;
   border-radius: var(--radius-pill);
-  background: color-mix(in srgb, var(--accent) 10%, transparent);
-  color: var(--accent);
-  border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 10%, transparent);
+  color: var(--accent-fg);
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 22%, transparent);
 }
 .amr-card__actions {
   display: flex;
@@ -1053,7 +1053,7 @@
   cursor: pointer;
   border: 1px solid var(--accent);
   background: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
   font: inherit;
   font-weight: 600;
   font-size: 13px;
@@ -1151,10 +1151,10 @@
   .composer-row .composer-send span { display: none; }
 }
 .composer-shell:focus-within {
-  border-color: color-mix(in srgb, var(--accent) 22%, var(--border-strong));
+  border-color: color-mix(in srgb, var(--accent-mix) 22%, var(--border-strong));
   box-shadow:
     0 1px 2px color-mix(in srgb, var(--text) 6%, transparent),
-    0 0 0 1px color-mix(in srgb, var(--accent) 6%, transparent);
+    0 0 0 1px color-mix(in srgb, var(--accent-mix) 6%, transparent);
 }
 /* Design-system picker row at the top of the composer card (moved out of
    the former chrome header). A full-bleed hairline divider separates it
@@ -1183,7 +1183,7 @@
   padding: 5px 8px;
   border: 1px solid var(--border-soft);
   border-radius: var(--radius);
-  background: color-mix(in srgb, var(--accent) 7%, var(--bg-panel));
+  background: color-mix(in srgb, var(--accent-mix) 7%, var(--bg-panel));
   color: var(--text);
   font-size: 12px;
   line-height: 1.25;
@@ -1215,7 +1215,7 @@
 }
 .composer-input-wrap:focus-within {
   background: var(--bg-panel);
-  border-color: color-mix(in srgb, var(--selected) 28%, var(--border));
+  border-color: color-mix(in srgb, var(--selected-mix) 28%, var(--border));
 }
 /* The wrapper that owns scroll + max-height (Lexical's ContentEditable is
    the inner [contenteditable] element). */
@@ -1378,6 +1378,13 @@
 .composer-inline-mention--mcp        { --m-hue: var(--purple);  --m-tint: var(--purple-bg); }
 .composer-inline-mention--file       { --m-hue: var(--blue);    --m-tint: var(--blue-bg); }
 .composer-inline-mention--connector  { --m-hue: var(--green);   --m-tint: var(--green-bg); }
+/* Nanis (anti-marrón): en oscuro un tono cálido (acento, marca de un conector) mezclado con el
+   gris del panel da marrón. Fondo y filo de la píldora van en gris de escala; el color queda en
+   el punto y en el texto. */
+[data-theme="dark"] .composer-inline-mention { border-color: var(--border-strong); background: var(--bg-muted); }
+[data-theme="dark"] .composer-inline-mention::before { box-shadow: 0 0 0 2px var(--bg-muted); }
+[data-theme="dark"] .composer-inline-mention:hover { border-color: var(--text-faint); background: var(--accent-soft); }
+[data-theme="dark"] .composer-inline-mention.selected { background: var(--accent-soft); }
 .composer-inline-mention--asset      { --m-hue: var(--text-soft); --m-tint: var(--bg-subtle); }
 /* Working-directory picker row, directly below the input and above the
    controls — mirrors the Home composer's placement. */
@@ -1607,7 +1614,7 @@
   color: var(--text);
 }
 .session-mode-toggle__option.is-active {
-  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 10%, transparent);
   color: var(--text-strong);
 }
 .session-mode-toggle__label {
@@ -1652,7 +1659,7 @@
 .session-mode-cost--high {
   --cost-color: var(--amber);
   --cost-bg: var(--amber-bg);
-  --cost-border: color-mix(in srgb, var(--amber) 32%, transparent);
+  --cost-border: color-mix(in srgb, var(--warn-mix) 32%, transparent);
 }
 .session-mode-cost__meter {
   display: inline-flex;
@@ -1717,7 +1724,7 @@
   align-items: center;
   justify-content: center;
   border-radius: var(--radius-sm);
-  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 12%, transparent);
   color: var(--text-strong);
 }
 .session-mode-card__heading {
@@ -1812,8 +1819,8 @@
 }
 .composer-research:hover:not(:disabled) { background: var(--bg-fill-tertiary); color: var(--text); }
 .composer-research.on {
-  background: color-mix(in oklab, var(--accent) 12%, transparent);
-  color: var(--accent);
+  background: color-mix(in oklab, var(--accent-mix) 12%, transparent);
+  color: var(--accent-fg);
 }
 .composer-research-dot {
   width: 6px;
@@ -1832,7 +1839,7 @@
   height: 32px;
   background: var(--accent);
   border: 1px solid var(--accent);
-  color: white;
+  color: var(--accent-contrast);
   font-weight: 650;
   padding: 0 11px;
   font-size: 12.5px;
@@ -2128,13 +2135,13 @@
 }
 
 .preview-draw-note-input::placeholder {
-  color: rgba(255, 225, 210, 0.86);
+  color: rgba(255, 255, 255, 0.72);
 }
 
 .preview-draw-note-input:focus {
-  background: rgba(218, 97, 56, 0.26) !important;
-  border-color: rgba(255, 184, 140, 0.95) !important;
-  box-shadow: 0 0 0 3px rgba(218, 97, 56, 0.34), 0 0 18px rgba(218, 97, 56, 0.24) !important;
+  background: rgba(255, 255, 255, 0.16) !important;
+  border-color: #ff7a4d !important;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.12), 0 0 18px -4px rgba(255, 59, 31, 0.6) !important;
 }
 
 /* -------- Staged attachments -------------------------------------- */
@@ -2216,15 +2223,15 @@
   border-radius: var(--radius-sm);
   font-size: 10.5px;
   background: color-mix(in srgb, var(--accent-tint) 30%, var(--bg-panel));
-  border-color: color-mix(in srgb, var(--accent) 18%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 18%, var(--border));
 }
 .staged-context .staged-icon {
   width: 14px;
   height: 14px;
   flex-basis: 14px;
   border-radius: var(--radius-xs);
-  background: color-mix(in srgb, var(--accent) 9%, var(--bg-subtle));
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent-mix) 9%, var(--bg-subtle));
+  color: var(--accent-fg);
 }
 .staged-context .staged-icon svg {
   width: 8px;
@@ -2264,15 +2271,15 @@
    row next to the design-system picker. The chip itself is a plain container;
    its two controls (open-details + remove) are real sibling buttons. */
 .staged-context--plugin {
-  background: color-mix(in srgb, var(--accent) 9%, var(--bg-panel));
-  border-color: color-mix(in srgb, var(--accent) 22%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 9%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 22%, var(--border));
 }
 .staged-context--plugin .staged-icon {
-  background: color-mix(in srgb, var(--accent) 12%, var(--bg-subtle));
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent-mix) 12%, var(--bg-subtle));
+  color: var(--accent-fg);
 }
 .staged-context--plugin:hover {
-  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 40%, var(--border));
 }
 /* The chip's "open details" trigger: icon + name as a real <button> so it is a
    sibling of the remove button, not a role=button wrapper around it (nested

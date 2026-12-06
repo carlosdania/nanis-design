@@ -393,7 +393,7 @@
 .plugins-view__primary {
   border: 1px solid var(--accent);
   background: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
 }
 
 .plugins-view__primary:hover:not(:disabled) {
@@ -710,9 +710,9 @@
 
 .plugins-import-modal__choice:hover,
 .plugins-import-modal__choice.is-active {
-  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 35%, var(--border));
   background: var(--accent-tint);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 
 .plugins-import-modal__choice-icon {

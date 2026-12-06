@@ -104,9 +104,9 @@
 
 .scopeChipActive,
 .scopeChipActive:hover {
-  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  border-color: color-mix(in srgb, var(--accent-mix) 40%, transparent);
   background: var(--accent-tint);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 
 .scopeChip:focus-visible {
@@ -132,8 +132,8 @@
 }
 
 .scopeChipActive .scopeCount {
-  background: color-mix(in srgb, var(--accent) 12%, var(--bg-panel));
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent-mix) 12%, var(--bg-panel));
+  color: var(--accent-fg);
 }
 
 .scopeComingSoon {
@@ -180,9 +180,9 @@
 
 .surfacePillActive,
 .surfacePillActive:hover {
-  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  border-color: color-mix(in srgb, var(--accent-mix) 40%, transparent);
   background: var(--accent-tint);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 
 .surfacePill:focus-visible {
@@ -197,7 +197,7 @@
 }
 
 .surfacePillActive .surfaceCount {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 
 .categorySelect {
@@ -297,8 +297,8 @@
 }
 
 .skeletonRowActive {
-  background: color-mix(in srgb, var(--accent) 8%, var(--bg-panel));
-  border-color: color-mix(in srgb, var(--accent) 18%, transparent);
+  background: color-mix(in srgb, var(--accent-mix) 8%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 18%, transparent);
 }
 
 .skeletonThumb {
@@ -360,7 +360,7 @@
 .itemActive,
 .itemActive:hover {
   background: var(--accent-tint);
-  border-color: color-mix(in srgb, var(--accent) 24%, transparent);
+  border-color: color-mix(in srgb, var(--accent-mix) 24%, transparent);
 }
 
 .itemThumb {
@@ -457,7 +457,7 @@
   padding: 1px 7px;
   border-radius: var(--radius-pill);
   background: var(--accent-tint);
-  color: var(--accent);
+  color: var(--accent-fg);
   font-size: 10px;
   font-weight: 660;
   letter-spacing: 0.02em;
@@ -681,7 +681,7 @@
 }
 
 .skeletonLogoThumbActive {
-  outline: 2px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  outline: 2px solid color-mix(in srgb, var(--accent-mix) 55%, transparent);
   outline-offset: 2px;
 }
 

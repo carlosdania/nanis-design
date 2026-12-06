@@ -38,7 +38,7 @@ export const KIND_META: Record<BadgeKind, { label: string; tint: string }> = {
   image: { label: 'Image', tint: '#2563eb' },
   video: { label: 'Video', tint: '#db2777' },
   'design-system': { label: 'Design system', tint: '#16a34a' },
-  html: { label: 'HTML', tint: '#d97706' },
+  html: { label: 'HTML', tint: '#e11d48' }, // Nanis: el ámbar aguado sobre oscuro es marrón
   font: { label: 'Font', tint: '#7c3aed' },
   color: { label: 'Color', tint: '#0d9488' },
   text: { label: 'Text', tint: '#475569' },

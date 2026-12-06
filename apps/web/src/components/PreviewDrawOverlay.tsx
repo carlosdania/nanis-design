@@ -1081,11 +1081,11 @@ export function PreviewDrawOverlay({
               disabled={sending}
               placeholder={t('chat.annotationNotePlaceholder')}
               style={{
-                background: 'rgba(218, 97, 56, 0.18)',
-                border: '1px solid rgba(248, 150, 104, 0.82)',
+                background: 'rgba(255, 255, 255, 0.10)',
+                border: '1px solid #ff5a1f',
                 borderRadius: 999,
                 outline: 'none',
-                boxShadow: '0 0 0 3px rgba(218, 97, 56, 0.22)',
+                boxShadow: '0 0 0 3px rgba(255, 255, 255, 0.08)',
                 color: 'inherit',
                 flexGrow: 1,
                 flexShrink: 1,
