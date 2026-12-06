@@ -41,14 +41,14 @@ interface Props {
 // Curated palette so the customize swatch row stays compact and on-brand
 // without forcing a full color picker. The first entry mirrors --accent.
 const ACCENT_SWATCHES = [
-  '#c96442',
+  '#ff5a1f',
   '#2348b8',
   '#1f7a3a',
   '#6c3aa6',
-  '#d97a26',
-  '#9c2a25',
-  '#74716b',
-  '#0d0c0a',
+  '#0891b2',
+  '#db2777',
+  '#6b7280',
+  '#0b0b0c',
 ];
 
 export function PetSettings({ cfg, setCfg }: Props) {

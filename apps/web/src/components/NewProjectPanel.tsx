@@ -1479,15 +1479,15 @@ function FidelityCard({
 function WireframeArt() {
   return (
     <svg viewBox="0 0 120 70" width="100%" height="100%" aria-hidden>
-      <rect x="6" y="8" width="46" height="6" rx="2" fill="#d8d4cb" />
-      <rect x="6" y="20" width="34" height="4" rx="2" fill="#ebe8e1" />
-      <rect x="6" y="28" width="38" height="4" rx="2" fill="#ebe8e1" />
-      <rect x="6" y="36" width="30" height="4" rx="2" fill="#ebe8e1" />
-      <circle cx="22" cy="56" r="6" fill="none" stroke="#d8d4cb" strokeWidth="1.4" />
-      <rect x="64" y="8" width="50" height="54" rx="3" fill="none" stroke="#d8d4cb" strokeWidth="1.4" />
-      <rect x="70" y="14" width="38" height="4" rx="2" fill="#ebe8e1" />
-      <rect x="70" y="22" width="32" height="4" rx="2" fill="#ebe8e1" />
-      <rect x="70" y="30" width="38" height="4" rx="2" fill="#ebe8e1" />
+      <rect x="6" y="8" width="46" height="6" rx="2" fill="#d1d5db" />
+      <rect x="6" y="20" width="34" height="4" rx="2" fill="#e5e7eb" />
+      <rect x="6" y="28" width="38" height="4" rx="2" fill="#e5e7eb" />
+      <rect x="6" y="36" width="30" height="4" rx="2" fill="#e5e7eb" />
+      <circle cx="22" cy="56" r="6" fill="none" stroke="#d1d5db" strokeWidth="1.4" />
+      <rect x="64" y="8" width="50" height="54" rx="3" fill="none" stroke="#d1d5db" strokeWidth="1.4" />
+      <rect x="70" y="14" width="38" height="4" rx="2" fill="#e5e7eb" />
+      <rect x="70" y="22" width="32" height="4" rx="2" fill="#e5e7eb" />
+      <rect x="70" y="30" width="38" height="4" rx="2" fill="#e5e7eb" />
     </svg>
   );
 }
@@ -1495,15 +1495,15 @@ function WireframeArt() {
 function HighFidelityArt() {
   return (
     <svg viewBox="0 0 120 70" width="100%" height="100%" aria-hidden>
-      <rect x="6" y="8" width="34" height="6" rx="2" fill="#1a1916" />
-      <rect x="6" y="20" width="46" height="4" rx="2" fill="#74716b" />
-      <rect x="6" y="28" width="42" height="4" rx="2" fill="#b3b0a8" />
-      <rect x="6" y="40" width="22" height="9" rx="2" fill="#c96442" />
-      <rect x="64" y="8" width="50" height="54" rx="4" fill="#fbeee5" />
-      <rect x="70" y="14" width="38" height="4" rx="2" fill="#c96442" />
-      <rect x="70" y="22" width="32" height="3" rx="1.5" fill="#74716b" />
-      <rect x="70" y="29" width="36" height="3" rx="1.5" fill="#b3b0a8" />
-      <rect x="70" y="36" width="20" height="6" rx="2" fill="#c96442" />
+      <rect x="6" y="8" width="34" height="6" rx="2" fill="#111214" />
+      <rect x="6" y="20" width="46" height="4" rx="2" fill="#6b7280" />
+      <rect x="6" y="28" width="42" height="4" rx="2" fill="#9ca3af" />
+      <rect x="6" y="40" width="22" height="9" rx="2" fill="#ff5a1f" />
+      <rect x="64" y="8" width="50" height="54" rx="4" fill="#f3f4f6" />
+      <rect x="70" y="14" width="38" height="4" rx="2" fill="#ff5a1f" />
+      <rect x="70" y="22" width="32" height="3" rx="1.5" fill="#6b7280" />
+      <rect x="70" y="29" width="36" height="3" rx="1.5" fill="#9ca3af" />
+      <rect x="70" y="36" width="20" height="6" rx="2" fill="#ff5a1f" />
     </svg>
   );
 }

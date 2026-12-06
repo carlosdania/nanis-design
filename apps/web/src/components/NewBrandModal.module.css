@@ -168,7 +168,7 @@
 }
 
 .stage[data-status='running'] .stageIcon {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 
 .stage[data-status='error'] .stageIcon {
@@ -186,7 +186,7 @@
 .spinner {
   width: 13px;
   height: 13px;
-  border: 2px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border: 2px solid color-mix(in srgb, var(--accent-mix) 30%, transparent);
   border-top-color: var(--accent);
   border-radius: 50%;
   animation: spin 0.7s linear infinite;

@@ -21,7 +21,7 @@
   gap: 6px;
   min-height: 104px;
   padding: 18px 16px;
-  border: 1.5px dashed color-mix(in srgb, var(--border-strong) 70%, var(--accent) 30%);
+  border: 1.5px dashed color-mix(in srgb, var(--border-strong) 70%, var(--accent-mix) 30%);
   border-radius: 12px;
   background: color-mix(in srgb, var(--bg-subtle) 82%, var(--bg-panel) 18%);
   color: var(--text-muted);
@@ -39,19 +39,19 @@
   pointer-events: none;
 }
 .drop:hover {
-  border-color: color-mix(in srgb, var(--accent) 46%, var(--border-strong));
-  background: color-mix(in srgb, var(--accent) 5%, var(--bg-subtle));
+  border-color: color-mix(in srgb, var(--accent-mix) 46%, var(--border-strong));
+  background: color-mix(in srgb, var(--accent-mix) 5%, var(--bg-subtle));
   color: var(--text);
 }
 .drop:focus-visible {
   outline: 0;
-  border-color: color-mix(in srgb, var(--accent) 60%, var(--border-strong));
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 14%, transparent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-mix) 14%, transparent);
 }
 .dropActive {
   border-color: var(--accent);
   border-style: solid;
-  background: color-mix(in srgb, var(--accent) 9%, var(--bg-subtle));
+  background: color-mix(in srgb, var(--accent-mix) 9%, var(--bg-subtle));
   color: var(--text-strong);
   transform: translateY(-1px);
 }
@@ -62,8 +62,8 @@
   width: 38px;
   height: 38px;
   border-radius: 11px;
-  background: color-mix(in srgb, var(--accent) 12%, var(--bg-panel));
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent-mix) 12%, var(--bg-panel));
+  color: var(--accent-fg);
 }
 .dropTitle {
   font-size: 13px;
@@ -71,7 +71,7 @@
   color: var(--text);
 }
 .dropLink {
-  color: var(--accent);
+  color: var(--accent-fg);
   text-decoration: underline;
   text-underline-offset: 2px;
 }
@@ -117,12 +117,12 @@
     transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 .libraryBtn:hover {
-  border-color: color-mix(in srgb, var(--accent) 36%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 36%, var(--border));
   color: var(--text-strong);
   transform: translateY(-1px);
 }
 .libraryBtn .od-icon {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 
 .grid {
@@ -155,7 +155,7 @@
     box-shadow 160ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 .tileMain:hover {
-  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 40%, var(--border));
   transform: translateY(-1px);
   box-shadow: 0 8px 20px color-mix(in srgb, var(--shadow-color, #000) 10%, transparent);
 }
@@ -188,7 +188,7 @@
   height: 100%;
   color: color-mix(in srgb, var(--accent) 70%, var(--text-muted));
   background:
-    linear-gradient(135deg, color-mix(in srgb, var(--accent) 10%, var(--bg-panel)), var(--bg-subtle));
+    linear-gradient(135deg, color-mix(in srgb, var(--accent-mix) 10%, var(--bg-panel)), var(--bg-subtle));
 }
 .glyph[data-kind='pdf'] {
   color: #c0392b;
@@ -199,8 +199,8 @@
   background: linear-gradient(135deg, color-mix(in srgb, #8e44ad 12%, var(--bg-panel)), var(--bg-subtle));
 }
 .glyph[data-kind='slides'] {
-  color: #d97706;
-  background: linear-gradient(135deg, color-mix(in srgb, #d97706 12%, var(--bg-panel)), var(--bg-subtle));
+  color: var(--amber);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--warn-mix) 12%, var(--bg-panel)), var(--bg-subtle));
 }
 .glyph[data-kind='html'],
 .glyph[data-kind='text'] {
@@ -452,7 +452,7 @@
   background: var(--bg-subtle);
 }
 .lightboxFallbackGlyph[data-kind='slides'] {
-  color: #d97706;
+  color: var(--amber);
 }
 .lightboxFallbackName {
   margin: 10px 0 0;

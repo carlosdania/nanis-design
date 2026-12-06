@@ -37,7 +37,7 @@
 
 .briefChipIcon {
   display: inline-flex;
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 
 .briefChipLabel {
@@ -121,7 +121,7 @@
 
 .appliedIcon {
   display: inline-flex;
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 
 .appliedSummary {
@@ -298,7 +298,7 @@
 
 .ruleHeadIcon {
   display: inline-flex;
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 
 .ruleKicker {

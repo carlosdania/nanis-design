@@ -227,7 +227,7 @@
   transition: color 120ms var(--ease-out), border-color 120ms var(--ease-out);
 }
 .use-everywhere-snippet__copy:hover {
-  color: var(--accent);
+  color: var(--accent-fg);
   border-color: var(--accent);
 }
 .use-everywhere-snippet__pre {
@@ -297,7 +297,7 @@
 }
 .use-everywhere-modal__primary {
   background: var(--accent);
-  color: var(--accent-on, #fff);
+  color: var(--accent-contrast);
   border: 1px solid var(--accent);
 }
 .use-everywhere-modal__primary:hover {

@@ -158,7 +158,7 @@
 }
 .viewer-toolbar-more-item:hover:not(:disabled),
 .viewer-toolbar-more-item.active {
-  border-color: color-mix(in srgb, var(--accent) 26%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 26%, var(--border));
   background: var(--bg-subtle);
 }
 .viewer-toolbar-more-item:disabled {
@@ -313,12 +313,12 @@
 .viewer-action.primary {
   background: var(--accent);
   border: 1px solid var(--accent);
-  color: white;
+  color: var(--accent-contrast);
 }
 .viewer-action.primary:hover:not(:disabled) {
   background: var(--accent-hover);
   border-color: var(--accent-hover);
-  color: white;
+  color: var(--accent-contrast);
 }
 /* Primary actions support a subtle in-flight affordance via data-running. Keeps
    layout stable (unlike :disabled-only) so locale text width doesn't jump. */
@@ -778,7 +778,7 @@
 }
 .live-artifact-badge.refresh-status.tone-warning {
   color: var(--amber);
-  border-color: color-mix(in srgb, var(--amber) 28%, transparent);
+  border-color: color-mix(in srgb, var(--warn-mix) 28%, transparent);
   background: var(--amber-bg);
 }
 .live-artifact-badge.refresh-status.tone-error {
@@ -1166,7 +1166,7 @@
   color: var(--text);
 }
 .viewer-viewport-menu-item.active {
-  border-color: color-mix(in srgb, var(--accent) 28%, transparent);
+  border-color: color-mix(in srgb, var(--accent-mix) 28%, transparent);
   background: color-mix(in srgb, var(--accent-tint) 82%, var(--bg-panel));
   color: var(--accent-strong);
 }
@@ -1371,19 +1371,19 @@
   padding: 0;
   border: 3px solid #fff;
   border-radius: 50% 50% 50% 10px;
-  background: #d96a46;
-  color: white;
+  background: #ff5a1f;
+  color: #0b0b0c;
   font-size: 18px;
   font-weight: 800;
   line-height: 36px;
   text-align: center;
-  box-shadow: 0 10px 22px rgba(33, 24, 18, 0.22);
+  box-shadow: 0 10px 22px rgba(15, 18, 25, 0.22);
   pointer-events: auto;
   transform: translate(-50%, -50%);
 }
 .comment-saved-pin:hover,
 .comment-active-pin:hover {
-  background: #c95e3e;
+  background: #ff7238;
   transform: translate(-50%, calc(-50% - 1px));
 }
 .comment-active-pin {
@@ -1688,8 +1688,8 @@
 .comment-side-panel {
   --comment-accent: #ff5a3c;
   --comment-accent-strong: color-mix(in srgb, var(--comment-accent) 78%, var(--text));
-  --comment-accent-surface: color-mix(in srgb, var(--comment-accent) 10%, var(--bg-panel));
-  --comment-accent-surface-strong: color-mix(in srgb, var(--comment-accent) 18%, var(--bg-panel));
+  --comment-accent-surface: color-mix(in srgb, var(--tint-base, var(--comment-accent)) 10%, var(--bg-panel));
+  --comment-accent-surface-strong: color-mix(in srgb, var(--tint-base, var(--comment-accent)) 18%, var(--bg-panel));
   --comment-accent-border: color-mix(in srgb, var(--comment-accent) 64%, var(--border));
   position: relative;
   width: 320px;
@@ -1809,7 +1809,7 @@
   padding: 0 4px;
   border-radius: var(--radius-pill);
   background: #ff5a3c;
-  color: #fff;
+  color: #0b0b0c;
   font-size: 10px;
   font-weight: 700;
   line-height: 1;
@@ -2008,7 +2008,7 @@
   align-items: center;
   gap: 4px;
   background: var(--comment-accent);
-  color: #fff;
+  color: #0b0b0c;
   border: 1px solid var(--comment-accent);
   border-radius: var(--radius-sm);
   padding: 5px 10px;
@@ -2016,14 +2016,14 @@
   cursor: pointer;
 }
 .comment-side-selectbar .primary:disabled {
-  background: color-mix(in srgb, var(--comment-accent) 45%, var(--bg-panel));
-  border-color: color-mix(in srgb, var(--comment-accent) 45%, var(--border));
-  color: color-mix(in srgb, #fff 68%, var(--text-muted));
+  background: var(--bg-muted);
+  border-color: var(--border-strong);
+  color: var(--text-soft);
   cursor: not-allowed;
 }
 .comment-side-selectbar .primary:hover:not(:disabled) {
-  background: color-mix(in srgb, var(--comment-accent) 88%, #000);
-  border-color: color-mix(in srgb, var(--comment-accent) 88%, #000);
+  background: #ff7238;
+  border-color: #ff7238;
 }
 .comment-side-new-comment {
   flex: 0 0 auto;
@@ -2179,9 +2179,9 @@
   gap: 8px;
   padding: 10px;
   color: var(--text);
-  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border));
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 28%, var(--border));
   border-radius: var(--radius-sm);
-  background: color-mix(in srgb, var(--accent) 8%, var(--bg-panel));
+  background: color-mix(in srgb, var(--accent-mix) 8%, var(--bg-panel));
   font-size: 11px;
   line-height: 1.4;
 }
@@ -2191,8 +2191,8 @@
   flex: 0 0 16px;
   width: 16px;
   height: 16px;
-  color: var(--accent);
-  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  color: var(--accent-fg);
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 40%, transparent);
   border-radius: var(--radius-pill);
   font-size: 10px;
   font-weight: 700;
@@ -2647,18 +2647,18 @@ button.ghost.mcp-copy-btn:hover:not(:disabled) {
   margin-top: 8px;
 }
 .file-version-item:hover:not(.active) {
-  border-color: color-mix(in srgb, var(--accent) 26%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 26%, var(--border));
   background: color-mix(in srgb, var(--accent-tint) 42%, var(--bg-panel));
   box-shadow: var(--shadow-sm);
   transform: translateY(-1px);
 }
 .file-version-item:focus-visible {
   outline: none;
-  border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-mix) 22%, transparent);
 }
 .file-version-item.active {
-  border-color: color-mix(in srgb, var(--accent) 46%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 46%, var(--border));
   background: color-mix(in srgb, var(--accent-tint) 70%, var(--bg-panel));
   box-shadow: var(--shadow-sm);
 }
@@ -2715,13 +2715,13 @@ button.ghost.mcp-copy-btn:hover:not(:disabled) {
   text-overflow: ellipsis;
 }
 .file-version-source-badge.ai {
-  border-color: color-mix(in srgb, var(--accent) 32%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 32%, var(--border));
   background: color-mix(in srgb, var(--accent-tint) 72%, var(--bg-panel));
   color: var(--text);
 }
 .file-version-source-badge.manual {
-  border-color: color-mix(in srgb, #f59e0b 38%, var(--border));
-  background: color-mix(in srgb, #f59e0b 11%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--warn-mix) 38%, var(--border));
+  background: color-mix(in srgb, var(--warn-mix) 11%, var(--bg-panel));
   color: var(--text);
 }
 .file-version-source-badge.restore {
@@ -3004,7 +3004,7 @@ button.ghost.mcp-copy-btn:hover:not(:disabled) {
   width: 30px;
   height: 30px;
   border-radius: 50%;
-  border: 3px solid color-mix(in srgb, var(--accent) 22%, transparent);
+  border: 3px solid color-mix(in srgb, var(--accent-mix) 22%, transparent);
   border-top-color: var(--accent);
   animation: file-version-spin 720ms linear infinite;
 }

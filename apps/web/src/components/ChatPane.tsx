@@ -154,7 +154,7 @@ const IMAGE_STARTERS: StarterPrompt[] = [
     title: 'Flat illustration',
     tag: 'Illustration',
     prompt:
-      'A flat vector illustration of a cozy reading nook by a rainy window — geometric shapes, restrained 5-color palette (cream, terracotta, deep teal, burnt sienna, soft black), thin 1.5px line accents, no gradients, no textures, soft drop shadows only on the foreground armchair.',
+      'A flat vector illustration of a cozy reading nook by a rainy window — geometric shapes, restrained 5-color palette (cream, terracotta, deep teal, burnt sienna, soft black), thin 1.5px line accents, no gradients, no textures, soft drop shadows only on the foreground armchair.', // antimarron-ok: «sienna» es texto de un prompt, no un color
   },
 ];
 

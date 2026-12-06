@@ -70,7 +70,7 @@
 .ds-drop-zone-wrap > button:hover,
 .ds-github-access-toggle:hover,
 .ds-github-access-actions button:hover {
-  border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 30%, var(--border));
   color: var(--text-strong);
   transform: translateY(-1px);
 }
@@ -103,7 +103,7 @@
   place-items: center;
   width: 32px;
   height: 32px;
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .ds-setup-form {
   width: min(720px, calc(100vw - 40px));
@@ -216,8 +216,8 @@
 .ds-resource-description textarea:focus-visible,
 .ds-resource-inline input:focus,
 .ds-resource-inline input:focus-visible {
-  border-color: color-mix(in srgb, var(--accent) 48%, var(--border));
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent);
+  border-color: color-mix(in srgb, var(--accent-mix) 48%, var(--border));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-mix) 12%, transparent);
   outline: 0;
 }
 .ds-resource-section {
@@ -351,7 +351,7 @@
   align-items: center;
   gap: 4px;
   margin-left: 8px;
-  color: var(--accent);
+  color: var(--accent-fg);
   font-weight: 650;
   text-decoration: none;
   white-space: nowrap;
@@ -415,7 +415,7 @@
 }
 .ds-design-md-actions button.active {
   background: var(--bg-panel);
-  color: var(--accent);
+  color: var(--accent-fg);
   box-shadow: var(--shadow-xs);
 }
 .ds-design-md-actions button:disabled {
@@ -673,7 +673,7 @@
   display: grid;
   place-items: center;
   background: var(--ds-md-primary-bg);
-  color: var(--accent);
+  color: var(--accent-fg);
   font-size: 12px;
   font-weight: 750;
 }
@@ -689,7 +689,7 @@
   color: var(--text-strong);
 }
 .ds-resource-inline .ds-brand-start-btn svg {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 /* The Advanced disclosure sits flush with the asset row above it; give it the
    same generous padding as the resource rows so it does not read as cramped. */
@@ -733,7 +733,7 @@
   transition: border-color 160ms cubic-bezier(0.23, 1, 0.32, 1), background-color 160ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 .ds-source-link-chip:hover {
-  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 40%, var(--border));
   background: var(--bg-panel);
 }
 .ds-source-link-open {
@@ -898,7 +898,7 @@ a.ds-source-link-open:focus-visible {
 }
 .ds-github-access-badge.is-warning,
 .ds-github-access-badge.is-loading {
-  border-color: color-mix(in srgb, var(--amber) 28%, var(--border));
+  border-color: color-mix(in srgb, var(--warn-mix) 28%, var(--border));
   background: var(--amber-bg);
   color: var(--amber);
 }
@@ -942,7 +942,7 @@ a.ds-source-link-open:focus-visible {
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 1px dashed color-mix(in srgb, var(--border-strong) 76%, var(--accent) 24%);
+  border: 1px dashed color-mix(in srgb, var(--border-strong) 76%, var(--accent-mix) 24%);
   border-radius: 8px;
   background: color-mix(in srgb, var(--bg-subtle) 84%, var(--bg-panel) 16%);
   color: var(--text-muted);
@@ -950,8 +950,8 @@ a.ds-source-link-open:focus-visible {
   transition: background-color 160ms cubic-bezier(0.23, 1, 0.32, 1), border-color 160ms cubic-bezier(0.23, 1, 0.32, 1), color 160ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 .ds-drop-zone:hover {
-  border-color: color-mix(in srgb, var(--accent) 42%, var(--border-strong));
-  background: color-mix(in srgb, var(--accent) 5%, var(--bg-subtle));
+  border-color: color-mix(in srgb, var(--accent-mix) 42%, var(--border-strong));
+  background: color-mix(in srgb, var(--accent-mix) 5%, var(--bg-subtle));
   color: var(--text);
 }
 .ds-drop-zone span {
@@ -1024,8 +1024,8 @@ a.ds-source-link-open:focus-visible {
 }
 
 .ds-project-extraction-status.is-running {
-  border-color: color-mix(in srgb, var(--accent) 28%, var(--border));
-  background: color-mix(in srgb, var(--accent) 5%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 28%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 5%, var(--bg-panel));
 }
 
 .ds-project-extraction-status.is-complete {
@@ -1303,7 +1303,7 @@ a.ds-source-link-open:focus-visible {
   height: 100%;
   min-width: 8px;
   border-radius: inherit;
-  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 24%, transparent));
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent-mix) 24%, transparent));
   transition: width 180ms ease;
 }
 .ds-review-main {
@@ -1389,8 +1389,8 @@ a.ds-source-link-open:focus-visible {
   gap: 12px;
   padding: 16px;
   margin-bottom: 14px;
-  border-color: color-mix(in srgb, var(--accent) 32%, var(--border));
-  background: color-mix(in srgb, var(--accent) 8%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 32%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 8%, var(--bg-panel));
 }
 .ds-generation-review-card.is-succeeded {
   border-color: color-mix(in srgb, var(--green) 30%, var(--border));
@@ -1422,8 +1422,8 @@ a.ds-source-link-open:focus-visible {
   background: color-mix(in srgb, var(--blue) 6%, var(--bg-panel));
 }
 .ds-workspace-activity-card.is-running {
-  border-color: color-mix(in srgb, var(--accent) 36%, var(--border));
-  background: color-mix(in srgb, var(--accent) 8%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 36%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 8%, var(--bg-panel));
 }
 .ds-workspace-activity-card.is-succeeded {
   border-color: color-mix(in srgb, var(--green) 30%, var(--border));
@@ -1465,7 +1465,7 @@ a.ds-source-link-open:focus-visible {
   line-height: 1.35;
 }
 .ds-workspace-todos span.is-running {
-  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 40%, var(--border));
   color: var(--text);
 }
 .ds-workspace-todos span.is-succeeded {
@@ -1502,7 +1502,7 @@ a.ds-source-link-open:focus-visible {
   white-space: nowrap;
 }
 .ds-workspace-files-touched code.is-running {
-  border-color: color-mix(in srgb, var(--accent) 34%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 34%, var(--border));
   color: var(--text);
 }
 .ds-workspace-files-touched code.is-done {
@@ -1523,7 +1523,7 @@ a.ds-source-link-open:focus-visible {
   height: 100%;
   min-width: 8px;
   border-radius: inherit;
-  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 24%, transparent));
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent-mix) 24%, transparent));
   transition: width 180ms ease;
 }
 .ds-generation-review-steps {
@@ -1544,7 +1544,7 @@ a.ds-source-link-open:focus-visible {
   font-size: 11px;
 }
 .ds-generation-review-steps span.is-running {
-  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 40%, var(--border));
   color: var(--text);
 }
 .ds-generation-review-steps span.is-succeeded {
@@ -1558,8 +1558,8 @@ a.ds-source-link-open:focus-visible {
 .ds-warning-card {
   padding: 14px 16px;
   margin-bottom: 24px;
-  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
-  background: color-mix(in srgb, var(--accent) 9%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 35%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 9%, var(--bg-panel));
 }
 .ds-package-card {
   display: grid;
@@ -1590,9 +1590,9 @@ a.ds-source-link-open:focus-visible {
   justify-content: space-between;
   gap: 12px;
   padding: 12px;
-  border: 1px solid color-mix(in srgb, var(--accent) 26%, var(--border));
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 26%, var(--border));
   border-radius: 8px;
-  background: color-mix(in srgb, var(--accent) 6%, var(--bg-subtle));
+  background: color-mix(in srgb, var(--accent-mix) 6%, var(--bg-subtle));
 }
 .ds-token-contract-row > span {
   display: grid;
@@ -1691,7 +1691,7 @@ a.ds-source-link-open:focus-visible {
 }
 .ds-confidence-row span {
   padding: 4px 7px;
-  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border));
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 28%, var(--border));
   border-radius: 999px;
   color: var(--text-muted);
   font-size: 11px;
@@ -1861,8 +1861,8 @@ a.ds-source-link-open:focus-visible {
   text-transform: capitalize;
 }
 .ds-revision-history span.is-pending {
-  border-color: color-mix(in srgb, var(--accent) 38%, var(--border));
-  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent-mix) 38%, var(--border));
+  color: var(--accent-fg);
 }
 .ds-revision-history span.is-accepted {
   border-color: color-mix(in srgb, var(--green) 38%, var(--border));
@@ -2005,7 +2005,7 @@ a.ds-source-link-open:focus-visible {
 .ds-tag-tabs button.active {
   border-color: var(--accent);
   background: var(--accent-tint);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .ds-settings-page {
   gap: 16px;
@@ -2274,7 +2274,7 @@ a.ds-source-link-open:focus-visible {
   transition: transform 0.16s ease;
 }
 .ds-status-toggle.is-on {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .ds-status-toggle.is-on i {
   background: var(--accent);
@@ -2450,7 +2450,7 @@ a.ds-source-link-open:focus-visible {
   inset: 0;
   pointer-events: none;
   background-image:
-    linear-gradient(to right, color-mix(in srgb, var(--accent) 8%, transparent) 1px, transparent 1px),
+    linear-gradient(to right, color-mix(in srgb, var(--accent-mix) 8%, transparent) 1px, transparent 1px),
     linear-gradient(to bottom, color-mix(in srgb, var(--blue, #3b82f6) 7%, transparent) 1px, transparent 1px);
   background-size: 64px 64px;
   mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 76%, transparent 100%);
@@ -2476,7 +2476,7 @@ a.ds-source-link-open:focus-visible {
   z-index: -1;
   pointer-events: none;
   background:
-    linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent) 18%, transparent), transparent),
+    linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent-mix) 18%, transparent), transparent),
     linear-gradient(180deg, transparent, color-mix(in srgb, var(--green, #3d7a4f) 10%, transparent), transparent);
   background-size: 240% 1px, 1px 220%;
   background-repeat: no-repeat;
@@ -2489,13 +2489,13 @@ a.ds-source-link-open:focus-visible {
   height: 92px;
   display: grid;
   place-items: center;
-  color: var(--accent);
+  color: var(--accent-fg);
   animation: ds-project-emblem-float 2.8s cubic-bezier(0.23, 1, 0.32, 1) infinite;
 }
 .ds-project-loading-emblem__grid {
   position: absolute;
   inset: 9px;
-  border: 1px solid color-mix(in srgb, var(--accent) 24%, var(--border));
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 24%, var(--border));
   border-radius: 8px;
   opacity: 0.68;
   transform: rotate(45deg);
@@ -2506,7 +2506,7 @@ a.ds-source-link-open:focus-visible {
   position: absolute;
   inset: 50% 8px auto;
   height: 1px;
-  background: color-mix(in srgb, var(--accent) 26%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 26%, var(--border));
 }
 .ds-project-loading-emblem__grid::after {
   inset: 8px auto 8px 50%;
@@ -2519,11 +2519,11 @@ a.ds-source-link-open:focus-visible {
   height: 58px;
   display: grid;
   place-items: center;
-  border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--border));
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 30%, var(--border));
   border-radius: 8px;
   background: color-mix(in srgb, var(--bg-panel) 86%, transparent);
   box-shadow:
-    0 16px 46px color-mix(in srgb, var(--accent) 16%, transparent),
+    0 16px 46px color-mix(in srgb, var(--accent-mix) 16%, transparent),
     inset 0 1px 0 color-mix(in srgb, #fff 42%, transparent);
 }
 .ds-project-loading-mark::after {
@@ -2587,10 +2587,10 @@ a.ds-source-link-open:focus-visible {
   background: linear-gradient(
     90deg,
     var(--accent),
-    color-mix(in srgb, var(--blue, #3b82f6) 42%, var(--accent)),
-    color-mix(in srgb, var(--green, #3d7a4f) 38%, var(--accent))
+    color-mix(in srgb, var(--blue, #3b82f6) 42%, var(--accent-mix)),
+    color-mix(in srgb, var(--green, #3d7a4f) 38%, var(--accent-mix))
   );
-  box-shadow: 0 0 18px color-mix(in srgb, var(--accent) 24%, transparent);
+  box-shadow: 0 0 18px color-mix(in srgb, var(--accent-mix) 24%, transparent);
 }
 .ds-project-loading-progress.is-determinate span {
   transition: width 220ms cubic-bezier(0.23, 1, 0.32, 1);
@@ -2609,13 +2609,13 @@ a.ds-source-link-open:focus-visible {
 }
 .ds-project-loading-skeleton span {
   height: 26px;
-  border: 1px solid color-mix(in srgb, var(--accent) 14%, var(--border));
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 14%, var(--border));
   border-radius: 8px;
   background:
     linear-gradient(
       100deg,
       color-mix(in srgb, var(--bg-panel) 92%, transparent) 0%,
-      color-mix(in srgb, var(--accent) 13%, var(--bg-panel)) 42%,
+      color-mix(in srgb, var(--accent-mix) 13%, var(--bg-panel)) 42%,
       color-mix(in srgb, var(--blue, #3b82f6) 9%, var(--bg-panel)) 54%,
       color-mix(in srgb, var(--bg-panel) 92%, transparent) 100%
     );
@@ -2907,13 +2907,13 @@ a.ds-source-link-open:focus-visible {
   transition: background-color 160ms cubic-bezier(0.23, 1, 0.32, 1), border-color 160ms cubic-bezier(0.23, 1, 0.32, 1), color 160ms cubic-bezier(0.23, 1, 0.32, 1);
 }
 .ds-project-default-toggle:hover:not(:disabled) {
-  border-color: color-mix(in srgb, var(--accent) 38%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 38%, var(--border));
   background: var(--bg-subtle);
 }
 .ds-project-default-toggle.is-on {
-  border-color: color-mix(in srgb, var(--accent) 36%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 36%, var(--border));
   background: var(--accent-tint);
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .ds-project-default-toggle:disabled {
   cursor: not-allowed;
@@ -3073,12 +3073,12 @@ a.ds-source-link-open:focus-visible {
   color: var(--text-muted);
 }
 .ds-project-live-activity span.is-writing {
-  border-color: color-mix(in srgb, var(--accent) 36%, var(--border));
-  background: color-mix(in srgb, var(--accent) 7%, var(--bg));
-  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent-mix) 36%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 7%, var(--bg));
+  color: var(--accent-fg);
 }
 .ds-project-live-activity span.is-updated {
-  border-color: color-mix(in srgb, var(--amber) 36%, var(--border));
+  border-color: color-mix(in srgb, var(--warn-mix) 36%, var(--border));
   color: var(--amber);
 }
 .ds-project-live-activity span.is-error {
@@ -3101,12 +3101,12 @@ a.ds-source-link-open:focus-visible {
   align-items: center;
   gap: 12px;
   padding: 14px 16px;
-  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border));
+  border: 1px solid color-mix(in srgb, var(--accent-mix) 35%, var(--border));
   border-radius: var(--radius);
-  background: color-mix(in srgb, var(--accent) 7%, var(--bg-panel));
+  background: color-mix(in srgb, var(--accent-mix) 7%, var(--bg-panel));
 }
 .ds-project-warning-card > .od-icon {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .ds-project-warning-card span {
   min-width: 0;
@@ -3251,9 +3251,9 @@ a.ds-source-link-open:focus-visible {
   color: var(--blue);
 }
 .ds-project-section-state.is-running {
-  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
-  background: color-mix(in srgb, var(--accent) 8%, var(--bg-panel));
-  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent-mix) 40%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 8%, var(--bg-panel));
+  color: var(--accent-fg);
 }
 .ds-project-section-state.is-planned {
   border-color: color-mix(in srgb, var(--border-strong) 62%, var(--border));
@@ -3275,7 +3275,7 @@ a.ds-source-link-open:focus-visible {
   color: var(--red);
 }
 .ds-project-section-state.is-review {
-  border-color: color-mix(in srgb, var(--amber) 42%, var(--border));
+  border-color: color-mix(in srgb, var(--warn-mix) 42%, var(--border));
   background: color-mix(in srgb, var(--amber-bg) 55%, var(--bg-panel));
   color: var(--amber);
 }
@@ -3302,7 +3302,7 @@ a.ds-source-link-open:focus-visible {
   cursor: pointer;
 }
 .ds-project-review-actions button:hover {
-  border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 30%, var(--border));
   color: var(--text-strong);
 }
 .ds-project-review-actions button.active.success {
@@ -3406,7 +3406,7 @@ a.ds-source-link-open:focus-visible {
   background: var(--bg);
 }
 .ds-project-review-notice {
-  border: 1px solid color-mix(in srgb, var(--amber) 32%, var(--border));
+  border: 1px solid color-mix(in srgb, var(--warn-mix) 32%, var(--border));
   border-radius: var(--radius);
   background: color-mix(in srgb, var(--amber-bg) 42%, var(--bg-panel));
   color: var(--text);
@@ -3421,11 +3421,11 @@ a.ds-source-link-open:focus-visible {
   flex: none;
 }
 .ds-project-review-notice.is-running {
-  border-color: color-mix(in srgb, var(--accent) 32%, var(--border));
-  background: color-mix(in srgb, var(--accent) 6%, var(--bg-panel));
+  border-color: color-mix(in srgb, var(--accent-mix) 32%, var(--border));
+  background: color-mix(in srgb, var(--accent-mix) 6%, var(--bg-panel));
 }
 .ds-project-review-notice.is-running svg {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .ds-project-last-feedback {
   border: 1px solid color-mix(in srgb, var(--red) 24%, var(--border));

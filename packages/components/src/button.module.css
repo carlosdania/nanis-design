@@ -28,9 +28,9 @@
 .primary {
   background: var(--accent);
   border-color: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
   font-weight: 500;
-  box-shadow: 0 1px 0 rgba(180, 90, 59, 0.18) inset, var(--shadow-xs);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.12) inset, var(--shadow-xs);
 }
 
 .primary:hover:not(:disabled) {
@@ -41,7 +41,7 @@
 .primaryGhost {
   background: var(--bg-panel);
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-fg);
   font-weight: 500;
 }
 
@@ -78,4 +78,22 @@
 .button:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+/* Nanis (anti-marrón): en oscuro un naranja a media opacidad sobre negro es marrón;
+   deshabilitado = gris de escala opaco. */
+:global([data-theme="dark"]) .primary:disabled {
+  opacity: 1;
+  background: var(--bg-muted);
+  border-color: var(--border-strong);
+  color: var(--text-soft);
+  box-shadow: none;
+}
+@media (prefers-color-scheme: dark) {
+  :global(html:not([data-theme])) .primary:disabled {
+    opacity: 1;
+    background: var(--bg-muted);
+    border-color: var(--border-strong);
+    color: var(--text-soft);
+    box-shadow: none;
+  }
 }

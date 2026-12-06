@@ -49,7 +49,7 @@ describe('workspace tabs chrome styles', () => {
     expect(ruleValue(composerShell, 'padding')).toBe('7px');
     expect(ruleValue(composerShell, 'border-color')).toBe('color-mix(in srgb, var(--border) 84%, var(--border-strong))');
     expect(ruleValue(composerShell, 'box-shadow')).toBe('var(--shadow-sm)');
-    expect(ruleValue(focusedComposerShell, 'border-color')).toBe('color-mix(in srgb, var(--accent) 34%, var(--border-strong))');
+    expect(ruleValue(focusedComposerShell, 'border-color')).toBe('color-mix(in srgb, var(--accent-mix) 34%, var(--border-strong))');
     expect(ruleValue(focusedComposerShell, 'box-shadow')).toContain('0 0 0 1px');
   });
 

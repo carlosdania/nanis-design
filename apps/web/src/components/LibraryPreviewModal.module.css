@@ -263,7 +263,7 @@
 .urlValue {
   font-size: 16px;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--accent-fg);
   word-break: break-all;
   max-width: 60ch;
 }
@@ -273,7 +273,7 @@
   text-decoration: none;
 }
 .urlOpen:hover {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 
 /* --- footer ------------------------------------------------------------- */
@@ -297,7 +297,7 @@
   min-width: 0;
 }
 .tag {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .actions {
   display: flex;
@@ -313,7 +313,7 @@
   font-size: 13px;
   font-weight: 500;
   cursor: pointer;
-  color: var(--accent);
+  color: var(--accent-fg);
   text-decoration: none;
   border-radius: 8px;
   transition: background 140ms cubic-bezier(0.23, 1, 0.32, 1);

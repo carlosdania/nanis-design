@@ -22,7 +22,7 @@ const CURATED: Record<string, string> = {
   posthog: '#C8401A',
   gmail: '#C5221F',
   googledrive: '#1A73E8',
-  airtable: '#D54402',
+  airtable: '#F04A10', // Nanis: su naranja quemado original cae en la zona marrón
 };
 
 const FALLBACK_PALETTE = [
@@ -32,7 +32,7 @@ const FALLBACK_PALETTE = [
   '#6A4FB6',
   '#B0337A',
   '#0F766E',
-  '#9A6A00',
+  '#D1243F', // Nanis: antes un ocre (= marrón)
   '#334155',
 ];
 

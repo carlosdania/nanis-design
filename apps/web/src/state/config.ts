@@ -43,7 +43,7 @@ export const DEFAULT_PET: PetConfig = {
   custom: {
     name: 'Buddy',
     glyph: '🦄',
-    accent: '#c96442',
+    accent: '#ff5a1f',
     greeting: 'Hi! I am here whenever you need me.',
   },
 };

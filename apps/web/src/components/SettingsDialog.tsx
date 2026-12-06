@@ -177,6 +177,7 @@ import {
   applyAppearanceToDocument,
   normalizeAccentColor,
   resolveAccentColor,
+  isHouseAccent,
 } from '../state/appearance';
 import { isAutosaveDraftOnlyChange } from '../App';
 import {
@@ -8082,7 +8083,7 @@ function AppearanceSection({
         <span className="field-label">{accentLabel}</span>
         <div className="pet-swatches" role="radiogroup" aria-label={accentLabel}>
           {ACCENT_SWATCHES.map((color) => {
-            const active = currentAccent === color;
+            const active = currentAccent === color || (color === DEFAULT_ACCENT_COLOR && isHouseAccent(currentAccent));
             return (
               <button
                 key={color}

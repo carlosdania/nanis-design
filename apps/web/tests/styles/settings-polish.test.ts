@@ -37,8 +37,8 @@ describe('settings polish CSS', () => {
 
     expect(ruleValue(option, 'width')).toBe('100%');
     expect(ruleValue(option, 'display')).toBe('grid');
-    expect(ruleValue(selected, 'background')).toBe('color-mix(in srgb, var(--selected) 9%, var(--bg-subtle))');
-    expect(ruleValue(selectedHover, 'background')).toBe('color-mix(in srgb, var(--selected) 13%, var(--bg-subtle))');
+    expect(ruleValue(selected, 'background')).toBe('color-mix(in srgb, var(--selected-mix) 9%, var(--bg-subtle))');
+    expect(ruleValue(selectedHover, 'background')).toBe('color-mix(in srgb, var(--selected-mix) 13%, var(--bg-subtle))');
   });
 
   it('keeps the settings header above scrolling content rows', () => {

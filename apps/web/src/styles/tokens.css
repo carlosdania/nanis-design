@@ -1,56 +1,74 @@
 /* ============================================================
-   Nanis Design — neutral product workspace
+   Nanis Design — sistema «Brasa v2» de la NaniSuite (F7b, 2026-12-06)
+   Mismos valores que ~/.dania-platform (studio-ui) y
+   Jarvis/investigacion/2026-12-06-rediseno-suite/tokens/tokens.css, con los nombres de
+   variables de Open Design. Reglas (FEEDBACK-CARLOS-1): CERO marrón; oscuro por capas de
+   grises neutros casi negros; naranja-rojo #FF5A1F siempre OPACO y con tinta negra
+   (nunca texto blanco sobre naranja); claro en blanco + grises fríos con primario NEGRO
+   y el naranja solo de acento (filos, iconos, estado activo). Nada de naranja
+   translúcido sobre oscuro: los «tintes» de acento en oscuro son escalones de gris.
+   Lo comprueba scripts/nanis/qa/antimarron.mjs (CSS estático y DOM renderizado).
    ============================================================ */
 :root {
-  /* Surface palette — neutral app chrome that does not bias generated artifacts.
-     Keep warm/brand colors out of preview backgrounds; generated product UI
-     must choose its own palette through the active skill/design brief. */
-  --bg: #faf9f7;
-  --bg-app: #faf9f7;
-  --bg-panel: #fdfcfa;
-  --bg-subtle: #f4f5f7;
-  --bg-muted: #eef1f5;
-  --bg-fill-tertiary: rgba(0, 0, 0, 0.03);
-  --bg-fill-secondary: rgba(0, 0, 0, 0.06);
-  --bg-fill: rgba(0, 0, 0, 0.12);
-  --bg-elevated: #fffefc;
-  --border: #e1e5eb;
-  --border-strong: #c9d0da;
-  --border-soft: #edf0f4;
+  /* Superficies — claro: blanco + grises fríos de escala (no sesgan los artefactos). */
+  --bg: #f4f5f7;
+  --bg-app: #f4f5f7;
+  --bg-panel: #ffffff;
+  --bg-subtle: #f0f1f4;
+  --bg-muted: #e5e7eb;
+  --bg-fill-tertiary: rgba(11, 11, 12, 0.03);
+  --bg-fill-secondary: rgba(11, 11, 12, 0.06);
+  --bg-fill: rgba(11, 11, 12, 0.12);
+  --bg-elevated: #ffffff;
+  --border: #e3e5ea;
+  --border-strong: #cbcfd6;
+  --border-soft: #eceef2;
 
-  --text: #1a1916;
-  --text-strong: #0d0c0a;
-  --text-muted: #74716b;
-  --text-soft: #989590;
-  --text-faint: #b3b0a8;
+  --text: #0b0b0c;
+  --text-strong: #000000;
+  --text-muted: #474a52;
+  --text-soft: #5f636c;
+  --text-faint: #63676f;   /* ≥ 4,5:1 sobre --bg-muted */
 
-  /* Accent — Nanis Design action color for app chrome only. */
-  --accent: #c96442;
-  --accent-strong: #b45a3b;
-  --accent-soft: #f5d8cb;
-  --accent-tint: #fbeee5;
-  --accent-hover: #b45a3b;
+  /* Acción — en claro el primario es NEGRO (como la Suite); el naranja va en --selected,
+     --accent-line y --signal (filos, iconos, estado activo, cifras). */
+  --accent: #0b0b0c;
+  --accent-strong: #2a2a2e;
+  --accent-hover: #2a2a2e;
+  --accent-soft: #e5e7eb;
+  --accent-tint: #f0f1f4;
+  --accent-contrast: #ffffff;   /* tinta sobre --accent */
+  --accent-fg: #0b0b0c;         /* texto «de acento» (en oscuro, el naranja de texto #ff7a4d) */
+  --accent-line: #f04a10;       /* naranja de filo/icono sobre claro (≥ 3:1) */
+  --signal: #c8300a;            /* texto naranja sobre claro (bermellón, ≥ 4,8:1) */
+  --brasa: #ff5a1f;             /* el naranja de relleno de la marca (siempre con tinta negra) */
+  --on-brasa: #0b0b0c;
+  /* Color con el que se tiñen los «suaves» (color-mix de acento): en claro, gris desde el negro
+     primario; los de estado activo (--selected-mix) en melocotón desde el naranja. */
+  --accent-mix: #0b0b0c;
+  --selected-mix: #f04a10;
+  --warn-mix: #c8300a;
 
-  /* Semantic accent tints used by tool / status pills. */
-  --green: #1f7a3a;
-  --green-bg: #e8f7ee;
-  --green-border: #c6ead2;
-  --blue: #2348b8;
+  /* Semánticos (sin ámbar oscuro: en claro es marrón; el aviso va en bermellón como la Suite). */
+  --green: #12804a;
+  --green-bg: #e7f6ee;
+  --green-border: #bfe6cf;
+  --blue: #1f63d6;
   --blue-bg: #e8efff;
   --blue-border: #c8d6ff;
   --purple: #6c3aa6;
   --purple-bg: #f3ecf9;
   --purple-border: #e4d4f1;
-  --red: #9c2a25;
-  --red-bg: #fdecea;
-  --red-border: #f5c6c2;
-  --amber: #b26200;
-  --amber-bg: #fff3e0;
+  --red: #d1243f;
+  --red-bg: #fdecee;
+  --red-border: #f5c2ca;
+  --amber: #c8300a;
+  --amber-bg: #fff0ea;
 
-  --shadow-xs: 0 1px 0 rgba(28, 27, 26, 0.04);
-  --shadow-sm: 0 1px 2px rgba(28, 27, 26, 0.05), 0 1px 3px rgba(28, 27, 26, 0.04);
-  --shadow-md: 0 6px 24px rgba(28, 27, 26, 0.07), 0 2px 6px rgba(28, 27, 26, 0.04);
-  --shadow-lg: 0 24px 60px rgba(28, 27, 26, 0.16), 0 8px 16px rgba(28, 27, 26, 0.07);
+  --shadow-xs: 0 1px 0 rgba(15, 18, 25, 0.04);
+  --shadow-sm: 0 1px 2px rgba(15, 18, 25, 0.06), 0 1px 3px rgba(15, 18, 25, 0.04);
+  --shadow-md: 0 6px 24px rgba(15, 18, 25, 0.08), 0 2px 6px rgba(15, 18, 25, 0.05);
+  --shadow-lg: 0 24px 60px rgba(15, 18, 25, 0.18), 0 8px 16px rgba(15, 18, 25, 0.08);
 
   /* Corner-radius scale — the only radii UI should reach for (Shape
      Consistency Lock). xs for inline code / micro-chips, sm for controls,
@@ -74,130 +92,155 @@
   --dur-enter: 200ms;
   --dur-exit: 140ms;
 
-  /* "Active option" indicator color, intentionally separate from --accent
-     (brand orange used by primary CTAs like Create / Save). Use --selected
-     for "this option is the one currently picked" affordances — selected
-     fidelity card, focused input ring, active filter pill — so a primary
-     CTA and a selected state can coexist on the same screen without
-     competing. --selected-soft is the 16% tint for outer rings / fills. */
-  --selected: #2563eb;
-  --selected-soft: rgba(37, 99, 235, 0.16);
+  /* "Active option" indicator — separado de --accent (CTA). En la Suite el estado activo es
+     el filo naranja: --selected es naranja opaco y --selected-soft un anillo OPACO (nunca
+     naranja translúcido, que sobre oscuro da marrón). */
+  --selected: #f04a10;
+  --selected-soft: #ffd9cc;
 
-  --serif: 'Source Serif Pro', 'Source Serif 4', 'Iowan Old Style', 'Apple Garamond', Georgia, 'Times New Roman', serif;
-  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'Noto Sans', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+  /* Titulares: Fraunces (serif con carácter); interfaz: Geist; código: Geist Mono (autoalojadas). */
+  --serif: 'Fraunces Variable', 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --sans: 'Geist Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei UI', 'Noto Sans', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'Geist Mono Variable', ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
 
   --prose-font-size: 15px;
   --prose-line-height: 1.75;
-  --code-header-bg: #f4f5f7;
-  --code-body-bg: #f9fafb;
+  --code-header-bg: #f0f1f4;
+  --code-body-bg: #f7f8fa;
   --code-font-size: 13px;
   --code-line-height: 1.65;
 }
 
-/* Dark theme variables — shared between explicit [data-theme="dark"] and the
-   OS-level prefers-color-scheme media query (system mode = no data-theme attr). */
+/* Oscuro — capas de grises casi negros NEUTROS (#0b/#111/#161/#1f/#2a); las tarjetas se separan
+   por escalón de gris. Compartido entre [data-theme="dark"] y el modo sistema. */
 [data-theme="dark"] {
   color-scheme: dark;
-  --bg: #1a1917;
-  --bg-app: #1a1917;
-  --bg-panel: #222120;
-  --bg-subtle: #252321;
-  --bg-muted: #2e2c29;
-  --bg-fill-tertiary: rgba(255, 255, 255, 0.06);
-  --bg-fill-secondary: rgba(255, 255, 255, 0.10);
-  --bg-fill: rgba(255, 255, 255, 0.16);
-  --bg-elevated: #2a2825;
-  --border: #333128;
-  --border-strong: #46433c;
-  --border-soft: #2a2825;
+  --bg: #0b0b0c;
+  --bg-app: #0b0b0c;
+  --bg-panel: #111113;
+  --bg-subtle: #161618;
+  --bg-muted: #1f1f22;
+  --bg-fill-tertiary: rgba(255, 255, 255, 0.05);
+  --bg-fill-secondary: rgba(255, 255, 255, 0.09);
+  --bg-fill: rgba(255, 255, 255, 0.14);
+  --bg-elevated: #1f1f22;
+  --border: #2f2f34;
+  --border-strong: #3f3f46;
+  --border-soft: #1f1f22;
 
-  --text: #e8e4dc;
-  --text-strong: #f2ede4;
-  --text-muted: #9a9690;
-  --text-soft: #6e6b65;
-  --text-faint: #4e4b46;
+  --text: #f5f5f7;
+  --text-strong: #ffffff;
+  --text-muted: #b6b6bd;
+  --text-soft: #a0a0a8;
+  --text-faint: #8e8e96;   /* ≥ 4,5:1 sobre --bg-elevated */
 
-  --accent: #d97a56;
-  --accent-strong: #e8896a;
-  --accent-soft: #3d2318;
-  --accent-tint: #2e1a12;
-  --accent-hover: #e8896a;
+  --accent: #ff5a1f;
+  --accent-strong: #ff7238;
+  --accent-soft: #2a2a2e;
+  --accent-tint: #1f1f22;
+  --accent-hover: #ff7238;
+  --accent-contrast: #0b0b0c;
+  --accent-fg: #ff7a4d;
+  --accent-line: #ff5a1f;
+  --signal: #ff7a4d;
+  --brasa: #ff5a1f;
+  --on-brasa: #0b0b0c;
+  /* En oscuro un naranja aguado es marrón: los tintes de acento son escalones de gris. */
+  --accent-mix: #ffffff;
+  --selected-mix: #ffffff;
+  --warn-mix: #ffffff;   /* un ámbar aguado sobre negro es oliva/marrón: tinte gris + texto ámbar */
+  --tint-base: #ffffff;   /* tintes de colores LOCALES (mascotas, conectores, comentarios…) = gris en oscuro */
 
-  --green: #4caf72;
-  --green-bg: #0f2a18;
-  --green-border: #1a4028;
-  --blue: #6b8fe8;
+  --green: #3dd68c;
+  --green-bg: #102a1d;
+  --green-border: #1c4630;
+  --blue: #5ca8ff;
   --blue-bg: #0f1a38;
   --blue-border: #1a2c58;
-  --purple: #a87dd4;
+  --purple: #b48cf0;
   --purple-bg: #1e1030;
   --purple-border: #321a50;
-  --red: #e06b65;
-  --red-bg: #2a0e0c;
-  --red-border: #451714;
-  --amber: #e09a40;
-  --amber-bg: #2a1a04;
+  --red: #ff4d6a;
+  --red-bg: #2a0c14;
+  --red-border: #4a1424;
+  --amber: #ffc53d;
+  --amber-bg: #1f1f22;
 
-  --shadow-xs: 0 1px 0 rgba(0, 0, 0, 0.2);
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.2);
-  --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.25);
-  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6), 0 8px 16px rgba(0, 0, 0, 0.3);
+  --selected: #ff7a4d;
+  --selected-soft: #2a2a2e;
 
-  --code-header-bg: #1e1e20;
-  --code-body-bg: #18181b;
+  --shadow-xs: 0 1px 0 rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45), 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 24px 48px -20px rgba(0, 0, 0, 0.75), 0 2px 8px rgba(0, 0, 0, 0.45);
+
+  --code-header-bg: #161618;
+  --code-body-bg: #111113;
 }
 
 /* System mode: follow OS preference when no explicit data-theme is set. */
 @media (prefers-color-scheme: dark) {
   html:not([data-theme]) {
     color-scheme: dark;
-    --bg: #1a1917;
-    --bg-app: #1a1917;
-    --bg-panel: #222120;
-    --bg-subtle: #252321;
-    --bg-muted: #2e2c29;
-    --bg-fill-tertiary: rgba(255, 255, 255, 0.06);
-    --bg-fill-secondary: rgba(255, 255, 255, 0.10);
-    --bg-fill: rgba(255, 255, 255, 0.16);
-    --bg-elevated: #2a2825;
-    --border: #333128;
-    --border-strong: #46433c;
-    --border-soft: #2a2825;
+    --bg: #0b0b0c;
+    --bg-app: #0b0b0c;
+    --bg-panel: #111113;
+    --bg-subtle: #161618;
+    --bg-muted: #1f1f22;
+    --bg-fill-tertiary: rgba(255, 255, 255, 0.05);
+    --bg-fill-secondary: rgba(255, 255, 255, 0.09);
+    --bg-fill: rgba(255, 255, 255, 0.14);
+    --bg-elevated: #1f1f22;
+    --border: #2f2f34;
+    --border-strong: #3f3f46;
+    --border-soft: #1f1f22;
 
-    --text: #e8e4dc;
-    --text-strong: #f2ede4;
-    --text-muted: #9a9690;
-    --text-soft: #6e6b65;
-    --text-faint: #4e4b46;
+    --text: #f5f5f7;
+    --text-strong: #ffffff;
+    --text-muted: #b6b6bd;
+    --text-soft: #a0a0a8;
+    --text-faint: #8e8e96;   /* ≥ 4,5:1 sobre --bg-elevated */
 
-    --accent: #d97a56;
-    --accent-strong: #e8896a;
-    --accent-soft: #3d2318;
-    --accent-tint: #2e1a12;
-    --accent-hover: #e8896a;
+    --accent: #ff5a1f;
+    --accent-strong: #ff7238;
+    --accent-soft: #2a2a2e;
+    --accent-tint: #1f1f22;
+    --accent-hover: #ff7238;
+    --accent-contrast: #0b0b0c;
+    --accent-fg: #ff7a4d;
+    --accent-line: #ff5a1f;
+    --signal: #ff7a4d;
+    --brasa: #ff5a1f;
+    --on-brasa: #0b0b0c;
+    --accent-mix: #ffffff;
+    --selected-mix: #ffffff;
+    --warn-mix: #ffffff;
+    --tint-base: #ffffff;
 
-    --green: #4caf72;
-    --green-bg: #0f2a18;
-    --green-border: #1a4028;
-    --blue: #6b8fe8;
+    --green: #3dd68c;
+    --green-bg: #102a1d;
+    --green-border: #1c4630;
+    --blue: #5ca8ff;
     --blue-bg: #0f1a38;
     --blue-border: #1a2c58;
-    --purple: #a87dd4;
+    --purple: #b48cf0;
     --purple-bg: #1e1030;
     --purple-border: #321a50;
-    --red: #e06b65;
-    --red-bg: #2a0e0c;
-    --red-border: #451714;
-    --amber: #e09a40;
-    --amber-bg: #2a1a04;
+    --red: #ff4d6a;
+    --red-bg: #2a0c14;
+    --red-border: #4a1424;
+    --amber: #ffc53d;
+    --amber-bg: #1f1f22;
 
-    --shadow-xs: 0 1px 0 rgba(0, 0, 0, 0.2);
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.2);
-    --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.25);
-    --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6), 0 8px 16px rgba(0, 0, 0, 0.3);
+    --selected: #ff7a4d;
+    --selected-soft: #2a2a2e;
 
-    --code-header-bg: #1e1e20;
-    --code-body-bg: #18181b;
+    --shadow-xs: 0 1px 0 rgba(0, 0, 0, 0.35);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45), 0 1px 3px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.35);
+    --shadow-lg: 0 24px 48px -20px rgba(0, 0, 0, 0.75), 0 2px 8px rgba(0, 0, 0, 0.45);
+
+    --code-header-bg: #161618;
+    --code-body-bg: #111113;
   }
 }

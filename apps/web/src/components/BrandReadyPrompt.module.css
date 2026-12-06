@@ -124,7 +124,7 @@
     0 0 0 3px color-mix(in srgb, var(--success, #2da44e) 14%, transparent);
 }
 .dismiss:focus-visible {
-  outline: 2px solid color-mix(in srgb, var(--success, #2da44e) 70%, var(--accent, #0969da));
+  outline: 2px solid color-mix(in srgb, var(--success, #2da44e) 70%, var(--accent-mix));
   outline-offset: 2px;
 }
 

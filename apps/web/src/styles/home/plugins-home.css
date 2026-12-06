@@ -223,18 +223,18 @@
   font-variant-numeric: tabular-nums;
 }
 .plugins-home__chip--saved {
-  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
-  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent-mix) 35%, var(--border));
+  color: var(--accent-fg);
   background: var(--accent-tint);
 }
 .plugins-home__chip--saved.is-active {
   background: var(--accent);
   border-color: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
 }
 .plugins-home__chip--saved.is-active .plugins-home__chip-count {
-  color: white;
-  opacity: 0.85;
+  color: var(--accent-contrast);
+  opacity: 1; /* Nanis: tinta negra translúcida sobre naranja = marrón */
 }
 
 .plugins-home__linkbtn {
@@ -357,17 +357,17 @@
 }
 .plugins-home__pill--all {
   background: var(--accent-tint);
-  border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
-  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent-mix) 30%, var(--border));
+  color: var(--accent-fg);
 }
 .plugins-home__pill--all.is-active {
   background: var(--accent);
   border-color: var(--accent);
-  color: white;
+  color: var(--accent-contrast);
 }
 .plugins-home__pill--all.is-active .plugins-home__pill-count {
-  color: white;
-  opacity: 0.85;
+  color: var(--accent-contrast);
+  opacity: 1; /* Nanis: tinta negra translúcida sobre naranja = marrón */
 }
 .plugins-home__pill--sub-all {
   background: var(--bg-subtle);
@@ -469,7 +469,7 @@
   box-shadow: 0 0 0 1px var(--accent);
 }
 .plugins-home__card.is-featured {
-  border-color: color-mix(in srgb, var(--accent) 32%, var(--border));
+  border-color: color-mix(in srgb, var(--accent-mix) 32%, var(--border));
 }
 
 /* ============================================================
@@ -531,7 +531,7 @@
   text-overflow: ellipsis;
 }
 .plugins-home__gallery-name:hover {
-  color: var(--accent);
+  color: var(--accent-fg);
 }
 .plugins-home__gallery-name:focus-visible {
   outline: 2px solid var(--accent);
@@ -670,7 +670,7 @@
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(circle at 22% 18%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 34%),
+    radial-gradient(circle at 22% 18%, color-mix(in srgb, var(--accent-mix) 18%, transparent), transparent 34%),
     linear-gradient(135deg, color-mix(in srgb, var(--accent-tint) 64%, white), var(--bg-subtle));
 }
 .plugins-home__media-fallback-glyph {
@@ -884,7 +884,7 @@
   font-family: var(--serif);
   font-size: 56px;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--accent-fg);
   letter-spacing: -0.02em;
 }
 
@@ -1024,14 +1024,14 @@
 .plugins-home__card-save:hover,
 .plugins-home__card-save:focus-visible {
   background: var(--accent-tint);
-  border-color: color-mix(in srgb, var(--accent) 26%, transparent);
-  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent-mix) 26%, transparent);
+  color: var(--accent-fg);
   outline: none;
 }
 .plugins-home__card-save.is-saved {
-  background: color-mix(in srgb, var(--accent) 16%, white);
-  border-color: color-mix(in srgb, var(--accent) 32%, transparent);
-  color: var(--accent);
+  background: color-mix(in srgb, var(--accent-mix) 16%, white);
+  border-color: color-mix(in srgb, var(--accent-mix) 32%, transparent);
+  color: var(--accent-fg);
 }
 .plugins-home__card-title {
   display: inline-flex;
