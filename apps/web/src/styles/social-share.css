@@ -175,3 +175,16 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Nanis F7c (anti-marrón): en oscuro, el naranja de Reddit aguado (7 % de fondo, 32 % de borde) es marrón.
+   Fondo = escalón de gris y borde con la marca opaca (regla Brasa de la NaniSuite). */
+[data-theme='dark'] .social-share-button--reddit:is(:hover, :focus-visible) {
+  background: var(--bg-subtle);
+  border-color: var(--social-share-brand);
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) .social-share-button--reddit:is(:hover, :focus-visible) {
+    background: var(--bg-subtle);
+    border-color: var(--social-share-brand);
+  }
+}

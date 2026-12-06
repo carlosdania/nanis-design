@@ -4354,6 +4354,15 @@
 }
 
 @media (max-width: 900px) {
+  /* Nanis F7c: la regla heredada `.entry { grid-template-columns: 56px 1fr !important }` (workspace/drawer.css)
+     dejaba a la vista el carril CERRADO, que es `inert`: diez botones (Ayuda incluida) que no reciben el toque.
+     Cerrado = oculto, como en escritorio; el botón de la barra superior lo abre y entonces sí responde. */
+  .entry-shell--no-header .entry:not(.entry--rail-open) {
+    grid-template-columns: 0 minmax(0, 1fr) !important;
+  }
+  .entry-shell--no-header .entry:not(.entry--rail-open) .entry-nav-rail {
+    width: 100%;   /* sigue a la pista (0): sin esto los 56 px fijos de abajo tapan el contenido */
+  }
   .entry-nav-rail {
     width: 56px;
   }
